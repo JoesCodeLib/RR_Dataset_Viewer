@@ -1,0 +1,1005 @@
+set_id,cell_idx,row,col,char,prev_char,prompt,key,fname,point_idx_in_cell,x,y,pen_down,pen_up,end_of_char
+1,0,0,0,A,,Begin by writing the letter 'A'.,21718,130.pot,0,96.36420631162515,56.5463168683463,1,0,0
+1,0,0,0,A,,Begin by writing the letter 'A'.,21718,130.pot,1,102.86423811125465,54.58322395763692,1,0,0
+1,0,0,0,A,,Begin by writing the letter 'A'.,21718,130.pot,2,109.02514979638396,62.20686929220545,1,0,0
+1,0,0,0,A,,Begin by writing the letter 'A'.,21718,130.pot,3,100.96513403136235,111.7253546642233,1,0,0
+1,0,0,0,A,,Begin by writing the letter 'A'.,21718,130.pot,4,88.16487333368478,143.33340912333537,1,0,0
+1,0,0,0,A,,Begin by writing the letter 'A'.,21718,130.pot,5,49.78338128034174,222.5927481731881,1,0,0
+1,0,0,0,A,,Begin by writing the letter 'A'.,21718,130.pot,6,47.63575264141361,211.20344668071039,1,0,0
+1,0,0,0,A,,Begin by writing the letter 'A'.,21718,130.pot,7,57.51622751286251,162.17008689778535,0,1,0
+1,0,0,0,A,,Begin by writing the letter 'A'.,21718,130.pot,8,121.2711509394977,42.25041804067512,1,0,0
+1,0,0,0,A,,Begin by writing the letter 'A'.,21718,130.pot,9,129.47862419147347,47.54694086980542,1,0,0
+1,0,0,0,A,,Begin by writing the letter 'A'.,21718,130.pot,10,140.43545010072089,60.05806752538771,1,0,0
+1,0,0,0,A,,Begin by writing the letter 'A'.,21718,130.pot,11,152.1760282602891,93.85115313577867,1,0,0
+1,0,0,0,A,,Begin by writing the letter 'A'.,21718,130.pot,12,172.5168267732768,172.79031952522885,1,0,0
+1,0,0,0,A,,Begin by writing the letter 'A'.,21718,130.pot,13,174.36488278922826,215.13793759275828,1,0,0
+1,0,0,0,A,,Begin by writing the letter 'A'.,21718,130.pot,14,135.08788331585808,176.70213209675157,0,1,0
+1,0,0,0,A,,Begin by writing the letter 'A'.,21718,130.pot,15,71.66667568376313,161.03050280497882,1,0,0
+1,0,0,0,A,,Begin by writing the letter 'A'.,21718,130.pot,16,138.97498040779294,151.2000794849152,1,0,0
+1,0,0,0,A,,Begin by writing the letter 'A'.,21718,130.pot,17,161.61537550138368,142.8764462541573,0,1,0
+1,1,0,1,A,A,"After writing the letter 'A', write the letter 'A' next to it.",36789,515.pot,0,339.4786278086816,62.821811325461816,1,0,0
+1,1,0,1,A,A,"After writing the letter 'A', write the letter 'A' next to it.",36789,515.pot,1,356.617754667814,37.73866281778278,1,0,0
+1,1,0,1,A,A,"After writing the letter 'A', write the letter 'A' next to it.",36789,515.pot,2,251.79842447662895,238.3784083672693,1,0,0
+1,1,0,1,A,A,"After writing the letter 'A', write the letter 'A' next to it.",36789,515.pot,3,357.24920711819703,30.6390785352657,1,0,0
+1,1,0,1,A,A,"After writing the letter 'A', write the letter 'A' next to it.",36789,515.pot,4,382.18489461108356,81.41575181012261,1,0,0
+1,1,0,1,A,A,"After writing the letter 'A', write the letter 'A' next to it.",36789,515.pot,5,416.36749994787834,194.92562491940066,1,0,0
+1,1,0,1,A,A,"After writing the letter 'A', write the letter 'A' next to it.",36789,515.pot,6,415.6942412582955,226.54529738487972,1,0,0
+1,1,0,1,A,A,"After writing the letter 'A', write the letter 'A' next to it.",36789,515.pot,7,385.2630935663904,201.15105920387185,0,1,0
+1,1,0,1,A,A,"After writing the letter 'A', write the letter 'A' next to it.",36789,515.pot,8,289.7981454584155,156.6016644859541,1,0,0
+1,1,0,1,A,A,"After writing the letter 'A', write the letter 'A' next to it.",36789,515.pot,9,287.7518928287456,158.81293380995612,1,0,0
+1,1,0,1,A,A,"After writing the letter 'A', write the letter 'A' next to it.",36789,515.pot,10,380.8391985986932,142.60720183439707,1,0,0
+1,1,0,1,A,A,"After writing the letter 'A', write the letter 'A' next to it.",36789,515.pot,11,384.4933098176857,136.82906039200145,1,0,0
+1,1,0,1,A,A,"After writing the letter 'A', write the letter 'A' next to it.",36789,515.pot,12,353.5001131450108,119.64801500295222,0,1,0
+1,2,0,2,C,A,"After writing the letter 'A', write the letter 'C' next to it.",48454,706.pot,0,584.6349894764767,46.43253320031688,1,0,0
+1,2,0,2,C,A,"After writing the letter 'A', write the letter 'C' next to it.",48454,706.pot,1,571.0872297875414,38.63287717423322,1,0,0
+1,2,0,2,C,A,"After writing the letter 'A', write the letter 'C' next to it.",48454,706.pot,2,537.5616789616593,27.2787298242488,1,0,0
+1,2,0,2,C,A,"After writing the letter 'A', write the letter 'C' next to it.",48454,706.pot,3,504.95738300968344,61.24505893607822,1,0,0
+1,2,0,2,C,A,"After writing the letter 'A', write the letter 'C' next to it.",48454,706.pot,4,485.84581513026075,157.31523043614538,1,0,0
+1,2,0,2,C,A,"After writing the letter 'A', write the letter 'C' next to it.",48454,706.pot,5,489.33085189514424,196.4912764535178,1,0,0
+1,2,0,2,C,A,"After writing the letter 'A', write the letter 'C' next to it.",48454,706.pot,6,502.5943505194138,220.24362332925176,1,0,0
+1,2,0,2,C,A,"After writing the letter 'A', write the letter 'C' next to it.",48454,706.pot,7,522.0764453839143,224.7234204805741,1,0,0
+1,2,0,2,C,A,"After writing the letter 'A', write the letter 'C' next to it.",48454,706.pot,8,552.5392260166622,214.98746238338097,1,0,0
+1,2,0,2,C,A,"After writing the letter 'A', write the letter 'C' next to it.",48454,706.pot,9,604.2467727182028,167.38685032355204,0,1,0
+1,3,0,3,U,C,"After writing the letter 'C', write the letter 'U' next to it.",31385,336.pot,0,746.151300380502,92.78199862087969,1,0,0
+1,3,0,3,U,C,"After writing the letter 'C', write the letter 'U' next to it.",31385,336.pot,1,745.8817079701059,89.2761652953616,1,0,0
+1,3,0,3,U,C,"After writing the letter 'C', write the letter 'U' next to it.",31385,336.pot,2,735.3158323511227,107.45833107143011,1,0,0
+1,3,0,3,U,C,"After writing the letter 'C', write the letter 'U' next to it.",31385,336.pot,3,708.810090636745,168.2355558276705,1,0,0
+1,3,0,3,U,C,"After writing the letter 'C', write the letter 'U' next to it.",31385,336.pot,4,701.6802227653031,192.82487943281416,1,0,0
+1,3,0,3,U,C,"After writing the letter 'C', write the letter 'U' next to it.",31385,336.pot,5,709.0463019153412,204.64123487558746,1,0,0
+1,3,0,3,U,C,"After writing the letter 'C', write the letter 'U' next to it.",31385,336.pot,6,715.4004301284864,212.38911303117234,1,0,0
+1,3,0,3,U,C,"After writing the letter 'C', write the letter 'U' next to it.",31385,336.pot,7,735.4021882344036,216.0590530064865,1,0,0
+1,3,0,3,U,C,"After writing the letter 'C', write the letter 'U' next to it.",31385,336.pot,8,773.4340102299957,202.2756950171901,1,0,0
+1,3,0,3,U,C,"After writing the letter 'C', write the letter 'U' next to it.",31385,336.pot,9,810.2027849540663,172.1976941528075,1,0,0
+1,3,0,3,U,C,"After writing the letter 'C', write the letter 'U' next to it.",31385,336.pot,10,824.8445448597022,138.2250910696995,1,0,0
+1,3,0,3,U,C,"After writing the letter 'C', write the letter 'U' next to it.",31385,336.pot,11,836.4156024538166,78.47203926470607,1,0,0
+1,3,0,3,U,C,"After writing the letter 'C', write the letter 'U' next to it.",31385,336.pot,12,834.970310945841,52.55524085224843,1,0,0
+1,3,0,3,U,C,"After writing the letter 'C', write the letter 'U' next to it.",31385,336.pot,13,833.6049418283476,54.26220298989409,1,0,0
+1,3,0,3,U,C,"After writing the letter 'C', write the letter 'U' next to it.",31385,336.pot,14,836.2823143814135,66.40756144346042,0,1,0
+1,4,0,4,A,U,"After writing the letter 'U', write the letter 'A' next to it.",27061,252.pot,0,981.1106533197973,30.716210397889487,1,0,0
+1,4,0,4,A,U,"After writing the letter 'U', write the letter 'A' next to it.",27061,252.pot,1,977.9962219588693,72.79858139634909,1,0,0
+1,4,0,4,A,U,"After writing the letter 'U', write the letter 'A' next to it.",27061,252.pot,2,956.7179125049544,223.59789127035137,1,0,0
+1,4,0,4,A,U,"After writing the letter 'U', write the letter 'A' next to it.",27061,252.pot,3,958.5168684846385,199.3197684891636,0,1,0
+1,4,0,4,A,U,"After writing the letter 'U', write the letter 'A' next to it.",27061,252.pot,4,992.9190087388417,51.581299046998595,1,0,0
+1,4,0,4,A,U,"After writing the letter 'U', write the letter 'A' next to it.",27061,252.pot,5,991.3325855060107,54.51571280140946,1,0,0
+1,4,0,4,A,U,"After writing the letter 'U', write the letter 'A' next to it.",27061,252.pot,6,1023.8100315387248,97.68977112503391,1,0,0
+1,4,0,4,A,U,"After writing the letter 'U', write the letter 'A' next to it.",27061,252.pot,7,1038.7490312629866,140.87686124026186,1,0,0
+1,4,0,4,A,U,"After writing the letter 'U', write the letter 'A' next to it.",27061,252.pot,8,1040.4180605115048,177.61146722767015,1,0,0
+1,4,0,4,A,U,"After writing the letter 'U', write the letter 'A' next to it.",27061,252.pot,9,1032.8664119706536,181.9454458828238,0,1,0
+1,4,0,4,A,U,"After writing the letter 'U', write the letter 'A' next to it.",27061,252.pot,10,970.8484758534009,168.06798879650933,1,0,0
+1,4,0,4,A,U,"After writing the letter 'U', write the letter 'A' next to it.",27061,252.pot,11,968.6688767248793,162.9181878746427,1,0,0
+1,4,0,4,A,U,"After writing the letter 'U', write the letter 'A' next to it.",27061,252.pot,12,1013.1032100854081,143.04805517147523,0,1,0
+1,5,0,5,G,A,"After writing the letter 'A', write the letter 'G' next to it.",50473,738.pot,0,1221.6312409522043,46.44750270759154,1,0,0
+1,5,0,5,G,A,"After writing the letter 'A', write the letter 'G' next to it.",50473,738.pot,1,1209.644345154869,46.28633619435684,1,0,0
+1,5,0,5,G,A,"After writing the letter 'A', write the letter 'G' next to it.",50473,738.pot,2,1186.5436943067123,60.90268700941547,1,0,0
+1,5,0,5,G,A,"After writing the letter 'A', write the letter 'G' next to it.",50473,738.pot,3,1150.3679528695332,116.65749057354577,1,0,0
+1,5,0,5,G,A,"After writing the letter 'A', write the letter 'G' next to it.",50473,738.pot,4,1148.5713978677054,155.34131055622274,1,0,0
+1,5,0,5,G,A,"After writing the letter 'A', write the letter 'G' next to it.",50473,738.pot,5,1156.4348301362552,166.73806257588748,1,0,0
+1,5,0,5,G,A,"After writing the letter 'A', write the letter 'G' next to it.",50473,738.pot,6,1167.8873852199738,168.94834333963564,1,0,0
+1,5,0,5,G,A,"After writing the letter 'A', write the letter 'G' next to it.",50473,738.pot,7,1194.852512529103,163.62464160921363,1,0,0
+1,5,0,5,G,A,"After writing the letter 'A', write the letter 'G' next to it.",50473,738.pot,8,1236.9370810539488,140.1804980962212,1,0,0
+1,5,0,5,G,A,"After writing the letter 'A', write the letter 'G' next to it.",50473,738.pot,9,1226.7382496207213,140.30580529345636,1,0,0
+1,5,0,5,G,A,"After writing the letter 'A', write the letter 'G' next to it.",50473,738.pot,10,1224.16820618564,133.60543816662673,0,1,0
+1,5,0,5,G,A,"After writing the letter 'A', write the letter 'G' next to it.",50473,738.pot,11,1197.1300580470233,110.22882098667831,1,0,0
+1,5,0,5,G,A,"After writing the letter 'A', write the letter 'G' next to it.",50473,738.pot,12,1280.108533047167,102.19707930130903,1,0,0
+1,5,0,5,G,A,"After writing the letter 'A', write the letter 'G' next to it.",50473,738.pot,13,1256.5774624383632,112.00577405730998,0,1,0
+1,5,0,5,G,A,"After writing the letter 'A', write the letter 'G' next to it.",50473,738.pot,14,1223.8635941713585,118.0295494620286,1,0,0
+1,5,0,5,G,A,"After writing the letter 'A', write the letter 'G' next to it.",50473,738.pot,15,1219.8233624537213,122.6871571550764,1,0,0
+1,5,0,5,G,A,"After writing the letter 'A', write the letter 'G' next to it.",50473,738.pot,16,1220.1934170936654,122.66411931373547,1,0,0
+1,5,0,5,G,A,"After writing the letter 'A', write the letter 'G' next to it.",50473,738.pot,17,1228.857196774365,151.60156494866064,1,0,0
+1,5,0,5,G,A,"After writing the letter 'A', write the letter 'G' next to it.",50473,738.pot,18,1230.5945387959441,166.52382283508544,1,0,0
+1,5,0,5,G,A,"After writing the letter 'A', write the letter 'G' next to it.",50473,738.pot,19,1230.8804704481593,196.01802918702896,1,0,0
+1,5,0,5,G,A,"After writing the letter 'A', write the letter 'G' next to it.",50473,738.pot,20,1228.0788520111769,212.3813844457943,1,0,0
+1,5,0,5,G,A,"After writing the letter 'A', write the letter 'G' next to it.",50473,738.pot,21,1225.9635208108887,213.97959916452683,1,0,0
+1,5,0,5,G,A,"After writing the letter 'A', write the letter 'G' next to it.",50473,738.pot,22,1219.9101895635156,210.4933192686406,0,1,0
+1,6,0,6,E,G,"After writing the letter 'G', write the letter 'E' next to it.",25726,216.pot,0,1376.798122699422,47.78741023632297,1,0,0
+1,6,0,6,E,G,"After writing the letter 'G', write the letter 'E' next to it.",25726,216.pot,1,1433.0528721606393,38.1046232893629,1,0,0
+1,6,0,6,E,G,"After writing the letter 'G', write the letter 'E' next to it.",25726,216.pot,2,1457.3762738419834,36.606497815004616,1,0,0
+1,6,0,6,E,G,"After writing the letter 'G', write the letter 'E' next to it.",25726,216.pot,3,1489.389357393496,38.545538124751,1,0,0
+1,6,0,6,E,G,"After writing the letter 'G', write the letter 'E' next to it.",25726,216.pot,4,1485.4143218916329,46.903903373860956,1,0,0
+1,6,0,6,E,G,"After writing the letter 'G', write the letter 'E' next to it.",25726,216.pot,5,1455.8465795085299,48.41979322586991,0,1,0
+1,6,0,6,E,G,"After writing the letter 'G', write the letter 'E' next to it.",25726,216.pot,6,1407.4209812012093,51.34550872920779,1,0,0
+1,6,0,6,E,G,"After writing the letter 'G', write the letter 'E' next to it.",25726,216.pot,7,1395.476901844814,61.52162091091241,1,0,0
+1,6,0,6,E,G,"After writing the letter 'G', write the letter 'E' next to it.",25726,216.pot,8,1371.6393160811922,105.03471906942868,1,0,0
+1,6,0,6,E,G,"After writing the letter 'G', write the letter 'E' next to it.",25726,216.pot,9,1354.67105458436,192.4890479415474,1,0,0
+1,6,0,6,E,G,"After writing the letter 'G', write the letter 'E' next to it.",25726,216.pot,10,1363.0457826714821,207.5660551398786,1,0,0
+1,6,0,6,E,G,"After writing the letter 'G', write the letter 'E' next to it.",25726,216.pot,11,1384.2354467136079,220.95556510778218,1,0,0
+1,6,0,6,E,G,"After writing the letter 'G', write the letter 'E' next to it.",25726,216.pot,12,1493.8964166124533,197.81319657930203,1,0,0
+1,6,0,6,E,G,"After writing the letter 'G', write the letter 'E' next to it.",25726,216.pot,13,1486.0058047504954,193.6931027541247,1,0,0
+1,6,0,6,E,G,"After writing the letter 'G', write the letter 'E' next to it.",25726,216.pot,14,1461.490985469959,189.0981446833016,1,0,0
+1,6,0,6,E,G,"After writing the letter 'G', write the letter 'E' next to it.",25726,216.pot,15,1437.2625641862192,175.33037253809184,0,1,0
+1,6,0,6,E,G,"After writing the letter 'G', write the letter 'E' next to it.",25726,216.pot,16,1371.7576861419955,132.2811549209841,1,0,0
+1,6,0,6,E,G,"After writing the letter 'G', write the letter 'E' next to it.",25726,216.pot,17,1374.0981273659345,129.96168963111003,1,0,0
+1,6,0,6,E,G,"After writing the letter 'G', write the letter 'E' next to it.",25726,216.pot,18,1483.47012983757,123.72928640375216,1,0,0
+1,6,0,6,E,G,"After writing the letter 'G', write the letter 'E' next to it.",25726,216.pot,19,1499.9678867514172,117.98181928269697,0,1,0
+1,7,0,7,E,E,"After writing the letter 'E', write the letter 'E' next to it.",7950,1042.pot,0,1627.5019864805392,36.099691860441645,1,0,0
+1,7,0,7,E,E,"After writing the letter 'E', write the letter 'E' next to it.",7950,1042.pot,1,1624.17467411697,33.26583669998353,1,0,0
+1,7,0,7,E,E,"After writing the letter 'E', write the letter 'E' next to it.",7950,1042.pot,2,1633.326036406385,38.23265510034203,1,0,0
+1,7,0,7,E,E,"After writing the letter 'E', write the letter 'E' next to it.",7950,1042.pot,3,1678.503746564981,37.20980700321487,1,0,0
+1,7,0,7,E,E,"After writing the letter 'E', write the letter 'E' next to it.",7950,1042.pot,4,1690.0800850245694,35.03916203212932,1,0,0
+1,7,0,7,E,E,"After writing the letter 'E', write the letter 'E' next to it.",7950,1042.pot,5,1676.727943023937,21.642282253520076,0,1,0
+1,7,0,7,E,E,"After writing the letter 'E', write the letter 'E' next to it.",7950,1042.pot,6,1630.5680423371339,50.42208484267671,1,0,0
+1,7,0,7,E,E,"After writing the letter 'E', write the letter 'E' next to it.",7950,1042.pot,7,1619.3473244229906,71.07475725564088,1,0,0
+1,7,0,7,E,E,"After writing the letter 'E', write the letter 'E' next to it.",7950,1042.pot,8,1614.469593076567,96.94643366159063,1,0,0
+1,7,0,7,E,E,"After writing the letter 'E', write the letter 'E' next to it.",7950,1042.pot,9,1609.2864108206322,165.2116197710991,1,0,0
+1,7,0,7,E,E,"After writing the letter 'E', write the letter 'E' next to it.",7950,1042.pot,10,1605.7832058270524,216.43050460353044,1,0,0
+1,7,0,7,E,E,"After writing the letter 'E', write the letter 'E' next to it.",7950,1042.pot,11,1592.6152281962427,210.73306216085663,0,1,0
+1,7,0,7,E,E,"After writing the letter 'E', write the letter 'E' next to it.",7950,1042.pot,12,1619.3949757031828,127.5775732377342,1,0,0
+1,7,0,7,E,E,"After writing the letter 'E', write the letter 'E' next to it.",7950,1042.pot,13,1622.0079196562517,125.29385042890996,1,0,0
+1,7,0,7,E,E,"After writing the letter 'E', write the letter 'E' next to it.",7950,1042.pot,14,1689.5037115082773,120.52366146971993,1,0,0
+1,7,0,7,E,E,"After writing the letter 'E', write the letter 'E' next to it.",7950,1042.pot,15,1676.2601919958406,124.12856334986417,0,1,0
+1,7,0,7,E,E,"After writing the letter 'E', write the letter 'E' next to it.",7950,1042.pot,16,1598.6522809737853,220.46610553330368,1,0,0
+1,7,0,7,E,E,"After writing the letter 'E', write the letter 'E' next to it.",7950,1042.pot,17,1588.7971096687934,223.4055407835266,1,0,0
+1,7,0,7,E,E,"After writing the letter 'E', write the letter 'E' next to it.",7950,1042.pot,18,1616.4846119153365,228.90060869132276,1,0,0
+1,7,0,7,E,E,"After writing the letter 'E', write the letter 'E' next to it.",7950,1042.pot,19,1652.6745115635438,229.00918425660475,1,0,0
+1,7,0,7,E,E,"After writing the letter 'E', write the letter 'E' next to it.",7950,1042.pot,20,1702.2885962655594,226.29684783661241,1,0,0
+1,7,0,7,E,E,"After writing the letter 'E', write the letter 'E' next to it.",7950,1042.pot,21,1733.255698791082,214.64161310833532,0,1,0
+1,8,0,8,A,E,"After writing the letter 'E', write the letter 'A' next to it.",27061,252.pot,0,1862.7339834991424,46.167320868311045,1,0,0
+1,8,0,8,A,E,"After writing the letter 'E', write the letter 'A' next to it.",27061,252.pot,1,1860.3924610246063,84.64133023242582,1,0,0
+1,8,0,8,A,E,"After writing the letter 'E', write the letter 'A' next to it.",27061,252.pot,2,1834.8705500325382,222.38939091085436,1,0,0
+1,8,0,8,A,E,"After writing the letter 'E', write the letter 'A' next to it.",27061,252.pot,3,1840.2439472393323,198.8093801940543,0,1,0
+1,8,0,8,A,E,"After writing the letter 'E', write the letter 'A' next to it.",27061,252.pot,4,1877.4308058202976,67.71405569120034,1,0,0
+1,8,0,8,A,E,"After writing the letter 'E', write the letter 'A' next to it.",27061,252.pot,5,1876.9552081570985,71.46533838729647,1,0,0
+1,8,0,8,A,E,"After writing the letter 'E', write the letter 'A' next to it.",27061,252.pot,6,1901.1672114270264,106.45765003965658,1,0,0
+1,8,0,8,A,E,"After writing the letter 'E', write the letter 'A' next to it.",27061,252.pot,7,1909.6894887345725,148.07837950526314,1,0,0
+1,8,0,8,A,E,"After writing the letter 'E', write the letter 'A' next to it.",27061,252.pot,8,1914.9282025177397,179.10888034996592,1,0,0
+1,8,0,8,A,E,"After writing the letter 'E', write the letter 'A' next to it.",27061,252.pot,9,1906.478769193175,180.47835992837344,0,1,0
+1,8,0,8,A,E,"After writing the letter 'E', write the letter 'A' next to it.",27061,252.pot,10,1848.6783596308328,170.49513945780558,1,0,0
+1,8,0,8,A,E,"After writing the letter 'E', write the letter 'A' next to it.",27061,252.pot,11,1850.1368256529909,166.93363306535588,1,0,0
+1,8,0,8,A,E,"After writing the letter 'E', write the letter 'A' next to it.",27061,252.pot,12,1891.2889089665932,151.06264275109118,0,1,0
+1,9,0,9,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,0,2064.900317162484,82.1312220992862,1,0,0
+1,9,0,9,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,1,2074.261683627102,69.93452315911634,1,0,0
+1,9,0,9,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,2,2101.6248394942586,54.64560062016416,1,0,0
+1,9,0,9,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,3,2145.7165396902587,39.316774970719386,0,1,0
+1,9,0,9,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,4,2065.80076650748,135.28228164930238,1,0,0
+1,9,0,9,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,5,2125.0133818126305,122.6988002077372,1,0,0
+1,9,0,9,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,6,2136.306074710935,112.69833169589234,1,0,0
+1,9,0,9,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,7,2146.491090305879,98.23081674595937,0,1,0
+1,9,0,9,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,8,2050.80891934892,96.79196029047972,1,0,0
+1,9,0,9,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,9,2051.386848139438,132.69589418835406,1,0,0
+1,9,0,9,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,10,2040.8194713766234,205.56125562497414,1,0,0
+1,9,0,9,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,11,2049.563656374773,217.6180487570631,1,0,0
+1,9,0,9,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,12,2123.9253408231957,204.03656087946234,1,0,0
+1,9,0,9,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,13,2150.780103782654,184.4609968344278,0,1,0
+1,10,1,0,A,E,"After writing the letter 'E', start a new line and write the letter 'A'.",27061,252.pot,0,105.37606435625997,298.9944668834272,1,0,0
+1,10,1,0,A,E,"After writing the letter 'E', start a new line and write the letter 'A'.",27061,252.pot,1,96.92131510801131,342.71745549456506,1,0,0
+1,10,1,0,A,E,"After writing the letter 'E', start a new line and write the letter 'A'.",27061,252.pot,2,69.08346372659034,480.4482380169682,1,0,0
+1,10,1,0,A,E,"After writing the letter 'E', start a new line and write the letter 'A'.",27061,252.pot,3,73.48242457298657,454.69777810541217,0,1,0
+1,10,1,0,A,E,"After writing the letter 'E', start a new line and write the letter 'A'.",27061,252.pot,4,111.56619070146695,324.6532150616275,1,0,0
+1,10,1,0,A,E,"After writing the letter 'E', start a new line and write the letter 'A'.",27061,252.pot,5,112.44291793062736,326.48430109858555,1,0,0
+1,10,1,0,A,E,"After writing the letter 'E', start a new line and write the letter 'A'.",27061,252.pot,6,136.63645973133427,365.01717620774053,1,0,0
+1,10,1,0,A,E,"After writing the letter 'E', start a new line and write the letter 'A'.",27061,252.pot,7,145.18007320320226,404.6637822439948,1,0,0
+1,10,1,0,A,E,"After writing the letter 'E', start a new line and write the letter 'A'.",27061,252.pot,8,148.38231138069096,435.6237357219661,1,0,0
+1,10,1,0,A,E,"After writing the letter 'E', start a new line and write the letter 'A'.",27061,252.pot,9,137.27028807032727,439.64123060324675,0,1,0
+1,10,1,0,A,E,"After writing the letter 'E', start a new line and write the letter 'A'.",27061,252.pot,10,85.68210220828956,424.7684473265292,1,0,0
+1,10,1,0,A,E,"After writing the letter 'E', start a new line and write the letter 'A'.",27061,252.pot,11,85.23905337316926,423.9759075949924,1,0,0
+1,10,1,0,A,E,"After writing the letter 'E', start a new line and write the letter 'A'.",27061,252.pot,12,127.89906390236553,407.9492157767935,0,1,0
+1,11,1,1,U,A,"After writing the letter 'A', write the letter 'U' next to it.",1616,036.pot,0,285.99270052565106,323.768508896611,1,0,0
+1,11,1,1,U,A,"After writing the letter 'A', write the letter 'U' next to it.",1616,036.pot,1,295.37979809044634,312.3438765673936,1,0,0
+1,11,1,1,U,A,"After writing the letter 'A', write the letter 'U' next to it.",1616,036.pot,2,270.27053859481555,459.0429539854756,1,0,0
+1,11,1,1,U,A,"After writing the letter 'A', write the letter 'U' next to it.",1616,036.pot,3,279.3630121550136,482.492742088621,1,0,0
+1,11,1,1,U,A,"After writing the letter 'A', write the letter 'U' next to it.",1616,036.pot,4,302.26377133990405,482.9925537922544,1,0,0
+1,11,1,1,U,A,"After writing the letter 'A', write the letter 'U' next to it.",1616,036.pot,5,355.70646360825685,455.72261186192475,1,0,0
+1,11,1,1,U,A,"After writing the letter 'A', write the letter 'U' next to it.",1616,036.pot,6,380.21845085764187,417.50018919353204,1,0,0
+1,11,1,1,U,A,"After writing the letter 'A', write the letter 'U' next to it.",1616,036.pot,7,388.96484539297956,400.2503065424146,1,0,0
+1,11,1,1,U,A,"After writing the letter 'A', write the letter 'U' next to it.",1616,036.pot,8,392.7314071074229,289.3508768423514,1,0,0
+1,11,1,1,U,A,"After writing the letter 'A', write the letter 'U' next to it.",1616,036.pot,9,393.73359658504484,294.33956081302966,0,1,0
+1,12,1,2,G,U,"After writing the letter 'U', write the letter 'G' next to it.",50473,738.pot,0,560.9093578824923,297.02525640616795,1,0,0
+1,12,1,2,G,U,"After writing the letter 'U', write the letter 'G' next to it.",50473,738.pot,1,544.8565063092713,298.9992637456211,1,0,0
+1,12,1,2,G,U,"After writing the letter 'U', write the letter 'G' next to it.",50473,738.pot,2,521.9900896017234,313.7295113321015,1,0,0
+1,12,1,2,G,U,"After writing the letter 'U', write the letter 'G' next to it.",50473,738.pot,3,479.7329402298975,370.9574004238451,1,0,0
+1,12,1,2,G,U,"After writing the letter 'U', write the letter 'G' next to it.",50473,738.pot,4,473.1363731499677,408.0450556548531,1,0,0
+1,12,1,2,G,U,"After writing the letter 'U', write the letter 'G' next to it.",50473,738.pot,5,482.68015185170884,421.06292966982096,1,0,0
+1,12,1,2,G,U,"After writing the letter 'U', write the letter 'G' next to it.",50473,738.pot,6,496.25377941231847,424.2774077428004,1,0,0
+1,12,1,2,G,U,"After writing the letter 'U', write the letter 'G' next to it.",50473,738.pot,7,522.0907536486764,415.49454099963646,1,0,0
+1,12,1,2,G,U,"After writing the letter 'U', write the letter 'G' next to it.",50473,738.pot,8,570.3430059485102,400.4916839151508,1,0,0
+1,12,1,2,G,U,"After writing the letter 'U', write the letter 'G' next to it.",50473,738.pot,9,557.6402928375904,400.4423766803147,1,0,0
+1,12,1,2,G,U,"After writing the letter 'U', write the letter 'G' next to it.",50473,738.pot,10,556.8668943331847,390.16026635464914,0,1,0
+1,12,1,2,G,U,"After writing the letter 'U', write the letter 'G' next to it.",50473,738.pot,11,525.5575128983105,365.2836968552041,1,0,0
+1,12,1,2,G,U,"After writing the letter 'U', write the letter 'G' next to it.",50473,738.pot,12,615.0780853351259,359.8152979170254,1,0,0
+1,12,1,2,G,U,"After writing the letter 'U', write the letter 'G' next to it.",50473,738.pot,13,590.7640099053043,373.01089102634705,0,1,0
+1,12,1,2,G,U,"After writing the letter 'U', write the letter 'G' next to it.",50473,738.pot,14,557.5682787916772,373.8046870088168,1,0,0
+1,12,1,2,G,U,"After writing the letter 'U', write the letter 'G' next to it.",50473,738.pot,15,551.6855841137149,377.1976611341051,1,0,0
+1,12,1,2,G,U,"After writing the letter 'U', write the letter 'G' next to it.",50473,738.pot,16,552.9372418892402,379.19626982575994,1,0,0
+1,12,1,2,G,U,"After writing the letter 'U', write the letter 'G' next to it.",50473,738.pot,17,558.338652875122,409.46430861965723,1,0,0
+1,12,1,2,G,U,"After writing the letter 'U', write the letter 'G' next to it.",50473,738.pot,18,558.7060339210948,426.55736373502316,1,0,0
+1,12,1,2,G,U,"After writing the letter 'U', write the letter 'G' next to it.",50473,738.pot,19,559.4571219513628,457.50198671802605,1,0,0
+1,12,1,2,G,U,"After writing the letter 'U', write the letter 'G' next to it.",50473,738.pot,20,554.6539822592182,475.2218149824881,1,0,0
+1,12,1,2,G,U,"After writing the letter 'U', write the letter 'G' next to it.",50473,738.pot,21,551.0363788720258,476.5636089163503,1,0,0
+1,12,1,2,G,U,"After writing the letter 'U', write the letter 'G' next to it.",50473,738.pot,22,548.160273109118,472.2434296718783,0,1,0
+1,13,1,3,C,G,"After writing the letter 'G', write the letter 'C' next to it.",27364,262.pot,0,813.9885362379251,306.32369803024113,1,0,0
+1,13,1,3,C,G,"After writing the letter 'G', write the letter 'C' next to it.",27364,262.pot,1,805.2735108812674,299.1722514646493,1,0,0
+1,13,1,3,C,G,"After writing the letter 'G', write the letter 'C' next to it.",27364,262.pot,2,787.5638954930548,298.14092550245624,1,0,0
+1,13,1,3,C,G,"After writing the letter 'G', write the letter 'C' next to it.",27364,262.pot,3,744.1678624624617,318.46206033874097,1,0,0
+1,13,1,3,C,G,"After writing the letter 'G', write the letter 'C' next to it.",27364,262.pot,4,707.4410093976234,366.0415426889098,1,0,0
+1,13,1,3,C,G,"After writing the letter 'G', write the letter 'C' next to it.",27364,262.pot,5,705.2855751374017,419.25738632817774,1,0,0
+1,13,1,3,C,G,"After writing the letter 'G', write the letter 'C' next to it.",27364,262.pot,6,732.6798018744596,470.1642497349069,1,0,0
+1,13,1,3,C,G,"After writing the letter 'G', write the letter 'C' next to it.",27364,262.pot,7,779.0358351237212,483.7261597051368,1,0,0
+1,13,1,3,C,G,"After writing the letter 'G', write the letter 'C' next to it.",27364,262.pot,8,837.8854199377251,485.7407418234353,0,1,0
+1,14,1,4,U,C,"After writing the letter 'C', write the letter 'U' next to it.",1090,024.pot,0,929.9303341111205,323.8944617851611,1,0,0
+1,14,1,4,U,C,"After writing the letter 'C', write the letter 'U' next to it.",1090,024.pot,1,929.179006551495,316.2774273613625,1,0,0
+1,14,1,4,U,C,"After writing the letter 'C', write the letter 'U' next to it.",1090,024.pot,2,931.8726434242961,317.52522049216145,1,0,0
+1,14,1,4,U,C,"After writing the letter 'C', write the letter 'U' next to it.",1090,024.pot,3,936.5413157782156,410.04116207545303,1,0,0
+1,14,1,4,U,C,"After writing the letter 'C', write the letter 'U' next to it.",1090,024.pot,4,945.7189221580397,440.3590316142811,1,0,0
+1,14,1,4,U,C,"After writing the letter 'C', write the letter 'U' next to it.",1090,024.pot,5,976.7504808733205,482.087210999028,1,0,0
+1,14,1,4,U,C,"After writing the letter 'C', write the letter 'U' next to it.",1090,024.pot,6,992.3365803672003,479.454709617086,1,0,0
+1,14,1,4,U,C,"After writing the letter 'C', write the letter 'U' next to it.",1090,024.pot,7,1025.3453764815063,455.21146449103367,1,0,0
+1,14,1,4,U,C,"After writing the letter 'C', write the letter 'U' next to it.",1090,024.pot,8,1042.1721800245784,418.6374099649536,1,0,0
+1,14,1,4,U,C,"After writing the letter 'C', write the letter 'U' next to it.",1090,024.pot,9,1048.1963187661695,337.64828046960264,1,0,0
+1,14,1,4,U,C,"After writing the letter 'C', write the letter 'U' next to it.",1090,024.pot,10,1035.6516401741483,290.35673618488556,1,0,0
+1,14,1,4,U,C,"After writing the letter 'C', write the letter 'U' next to it.",1090,024.pot,11,1032.8341412199761,285.92293861898503,1,0,0
+1,14,1,4,U,C,"After writing the letter 'C', write the letter 'U' next to it.",1090,024.pot,12,1032.0881098167733,290.2711902429138,0,1,0
+1,15,1,5,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23510,175.pot,0,1234.8564646395776,306.84029187526517,1,0,0
+1,15,1,5,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23510,175.pot,1,1231.8672464524284,301.9632268241493,1,0,0
+1,15,1,5,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23510,175.pot,2,1234.1392331153465,303.66851011724526,1,0,0
+1,15,1,5,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23510,175.pot,3,1208.9548735981698,378.749398705939,1,0,0
+1,15,1,5,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23510,175.pot,4,1159.2422029934667,471.78215804530896,1,0,0
+1,15,1,5,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23510,175.pot,5,1163.5243682355124,455.10133844501416,0,1,0
+1,15,1,5,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23510,175.pot,6,1238.4490529165942,322.37229539598206,1,0,0
+1,15,1,5,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23510,175.pot,7,1244.1541104575213,321.52076236869755,1,0,0
+1,15,1,5,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23510,175.pot,8,1249.0499628857353,320.2433186710077,1,0,0
+1,15,1,5,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23510,175.pot,9,1254.9023430574744,343.3627445967502,1,0,0
+1,15,1,5,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23510,175.pot,10,1272.9779472597018,428.4218035711161,1,0,0
+1,15,1,5,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23510,175.pot,11,1268.9612921142684,467.37461742253305,1,0,0
+1,15,1,5,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23510,175.pot,12,1260.3294307885628,488.3652386277198,1,0,0
+1,15,1,5,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23510,175.pot,13,1246.442236458541,489.49898182432787,1,0,0
+1,15,1,5,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23510,175.pot,14,1231.0061644836912,474.53976615084343,0,1,0
+1,15,1,5,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23510,175.pot,15,1198.6626457105979,412.474432934108,1,0,0
+1,15,1,5,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23510,175.pot,16,1196.4582089497046,407.74048684028236,1,0,0
+1,15,1,5,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23510,175.pot,17,1235.6836946661574,410.53082596233935,1,0,0
+1,15,1,5,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23510,175.pot,18,1270.3598364007362,404.19152448936643,1,0,0
+1,15,1,5,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23510,175.pot,19,1256.3345373445025,379.755657649155,0,1,0
+1,16,1,6,T,A,"After writing the letter 'A', write the letter 'T' next to it.",9208,106.pot,0,1344.005220089499,322.2217353678364,1,0,0
+1,16,1,6,T,A,"After writing the letter 'A', write the letter 'T' next to it.",9208,106.pot,1,1415.8753055858292,313.4847446432279,1,0,0
+1,16,1,6,T,A,"After writing the letter 'A', write the letter 'T' next to it.",9208,106.pot,2,1488.7966325932048,306.1094028765507,1,0,0
+1,16,1,6,T,A,"After writing the letter 'A', write the letter 'T' next to it.",9208,106.pot,3,1477.157804085355,304.69725387799144,0,1,0
+1,16,1,6,T,A,"After writing the letter 'A', write the letter 'T' next to it.",9208,106.pot,4,1434.9739247926445,331.1753325624073,1,0,0
+1,16,1,6,T,A,"After writing the letter 'A', write the letter 'T' next to it.",9208,106.pot,5,1442.887860555442,444.5096043477797,1,0,0
+1,16,1,6,T,A,"After writing the letter 'A', write the letter 'T' next to it.",9208,106.pot,6,1442.736327651946,464.3174101384875,1,0,0
+1,16,1,6,T,A,"After writing the letter 'A', write the letter 'T' next to it.",9208,106.pot,7,1442.4541809969212,471.52676263710634,1,0,0
+1,16,1,6,T,A,"After writing the letter 'A', write the letter 'T' next to it.",9208,106.pot,8,1442.971688577211,463.57084357322344,0,1,0
+1,17,1,7,T,T,"After writing the letter 'T', write the letter 'T' next to it.",9208,106.pot,0,1566.456946575407,303.0284716524647,1,0,0
+1,17,1,7,T,T,"After writing the letter 'T', write the letter 'T' next to it.",9208,106.pot,1,1648.3627335552835,309.5454414934476,1,0,0
+1,17,1,7,T,T,"After writing the letter 'T', write the letter 'T' next to it.",9208,106.pot,2,1736.930810581549,304.5808879322707,1,0,0
+1,17,1,7,T,T,"After writing the letter 'T', write the letter 'T' next to it.",9208,106.pot,3,1723.3482136034736,301.02067840521306,0,1,0
+1,17,1,7,T,T,"After writing the letter 'T', write the letter 'T' next to it.",9208,106.pot,4,1666.0986534035471,324.70758775307667,1,0,0
+1,17,1,7,T,T,"After writing the letter 'T', write the letter 'T' next to it.",9208,106.pot,5,1658.7688832192764,464.0615885173072,1,0,0
+1,17,1,7,T,T,"After writing the letter 'T', write the letter 'T' next to it.",9208,106.pot,6,1657.6828781718864,483.9489595430879,1,0,0
+1,17,1,7,T,T,"After writing the letter 'T', write the letter 'T' next to it.",9208,106.pot,7,1658.7130346074453,492.36775882325264,1,0,0
+1,17,1,7,T,T,"After writing the letter 'T', write the letter 'T' next to it.",9208,106.pot,8,1663.9961424056614,488.68577464909697,0,1,0
+1,18,1,8,D,T,"After writing the letter 'T', write the letter 'D' next to it.",25149,206.pot,0,1850.4926580890256,303.0342209790198,1,0,0
+1,18,1,8,D,T,"After writing the letter 'T', write the letter 'D' next to it.",25149,206.pot,1,1846.8035002970137,311.0836717687192,1,0,0
+1,18,1,8,D,T,"After writing the letter 'T', write the letter 'D' next to it.",25149,206.pot,2,1809.7839103356735,443.5539997871906,1,0,0
+1,18,1,8,D,T,"After writing the letter 'T', write the letter 'D' next to it.",25149,206.pot,3,1806.506405952143,458.28624842632445,1,0,0
+1,18,1,8,D,T,"After writing the letter 'T', write the letter 'D' next to it.",25149,206.pot,4,1796.845960466103,462.86855314636,0,1,0
+1,18,1,8,D,T,"After writing the letter 'T', write the letter 'D' next to it.",25149,206.pot,5,1859.4854073612325,296.4754527709668,1,0,0
+1,18,1,8,D,T,"After writing the letter 'T', write the letter 'D' next to it.",25149,206.pot,6,1887.7868855717447,294.9376328130637,1,0,0
+1,18,1,8,D,T,"After writing the letter 'T', write the letter 'D' next to it.",25149,206.pot,7,1914.999713241399,311.03809658614966,1,0,0
+1,18,1,8,D,T,"After writing the letter 'T', write the letter 'D' next to it.",25149,206.pot,8,1927.027897052148,324.1920944529703,1,0,0
+1,18,1,8,D,T,"After writing the letter 'T', write the letter 'D' next to it.",25149,206.pot,9,1943.4110329538244,356.8213723436134,1,0,0
+1,18,1,8,D,T,"After writing the letter 'T', write the letter 'D' next to it.",25149,206.pot,10,1940.9918798474064,388.28244372778295,1,0,0
+1,18,1,8,D,T,"After writing the letter 'T', write the letter 'D' next to it.",25149,206.pot,11,1925.9572217984073,410.8182383409782,1,0,0
+1,18,1,8,D,T,"After writing the letter 'T', write the letter 'D' next to it.",25149,206.pot,12,1903.139016836691,436.9681908088342,1,0,0
+1,18,1,8,D,T,"After writing the letter 'T', write the letter 'D' next to it.",25149,206.pot,13,1870.0992323643538,459.29527610315256,1,0,0
+1,18,1,8,D,T,"After writing the letter 'T', write the letter 'D' next to it.",25149,206.pot,14,1817.6077920524863,478.89381390670894,1,0,0
+1,18,1,8,D,T,"After writing the letter 'T', write the letter 'D' next to it.",25149,206.pot,15,1812.1215708418079,479.327706164157,1,0,0
+1,18,1,8,D,T,"After writing the letter 'T', write the letter 'D' next to it.",25149,206.pot,16,1798.906379143827,463.63753902932956,0,1,0
+1,19,1,9,D,D,"After writing the letter 'D', write the letter 'D' next to it.",40715,581.pot,0,2044.1562138574996,301.3746726071842,1,0,0
+1,19,1,9,D,D,"After writing the letter 'D', write the letter 'D' next to it.",40715,581.pot,1,2039.3377255696166,297.9564545478313,1,0,0
+1,19,1,9,D,D,"After writing the letter 'D', write the letter 'D' next to it.",40715,581.pot,2,2039.2481156578954,317.66057773196917,1,0,0
+1,19,1,9,D,D,"After writing the letter 'D', write the letter 'D' next to it.",40715,581.pot,3,2035.6286066512203,378.73987354081834,1,0,0
+1,19,1,9,D,D,"After writing the letter 'D', write the letter 'D' next to it.",40715,581.pot,4,2039.410204963969,438.1516225098136,1,0,0
+1,19,1,9,D,D,"After writing the letter 'D', write the letter 'D' next to it.",40715,581.pot,5,2042.8403420280097,455.5432115578312,1,0,0
+1,19,1,9,D,D,"After writing the letter 'D', write the letter 'D' next to it.",40715,581.pot,6,2045.994383580218,461.5121714362943,1,0,0
+1,19,1,9,D,D,"After writing the letter 'D', write the letter 'D' next to it.",40715,581.pot,7,2044.2227277197824,450.44742634338945,1,0,0
+1,19,1,9,D,D,"After writing the letter 'D', write the letter 'D' next to it.",40715,581.pot,8,2023.8681910806833,330.7016283619702,1,0,0
+1,19,1,9,D,D,"After writing the letter 'D', write the letter 'D' next to it.",40715,581.pot,9,2021.942291738792,310.9266982514881,1,0,0
+1,19,1,9,D,D,"After writing the letter 'D', write the letter 'D' next to it.",40715,581.pot,10,2028.13233344929,299.59872204549373,1,0,0
+1,19,1,9,D,D,"After writing the letter 'D', write the letter 'D' next to it.",40715,581.pot,11,2042.5802557175018,297.81441463216225,1,0,0
+1,19,1,9,D,D,"After writing the letter 'D', write the letter 'D' next to it.",40715,581.pot,12,2072.0785984143595,301.094842881486,1,0,0
+1,19,1,9,D,D,"After writing the letter 'D', write the letter 'D' next to it.",40715,581.pot,13,2115.7044765602577,321.4691165217604,1,0,0
+1,19,1,9,D,D,"After writing the letter 'D', write the letter 'D' next to it.",40715,581.pot,14,2137.544548695208,337.7415292733411,1,0,0
+1,19,1,9,D,D,"After writing the letter 'D', write the letter 'D' next to it.",40715,581.pot,15,2151.5336010212186,366.8748183898818,1,0,0
+1,19,1,9,D,D,"After writing the letter 'D', write the letter 'D' next to it.",40715,581.pot,16,2150.5066733217,401.113383758297,1,0,0
+1,19,1,9,D,D,"After writing the letter 'D', write the letter 'D' next to it.",40715,581.pot,17,2139.636055987433,417.02610052384586,1,0,0
+1,19,1,9,D,D,"After writing the letter 'D', write the letter 'D' next to it.",40715,581.pot,18,2098.0673891695697,454.2590149421063,1,0,0
+1,19,1,9,D,D,"After writing the letter 'D', write the letter 'D' next to it.",40715,581.pot,19,2078.23035266294,468.7990516273069,1,0,0
+1,19,1,9,D,D,"After writing the letter 'D', write the letter 'D' next to it.",40715,581.pot,20,2052.962206777003,477.4136454178496,1,0,0
+1,19,1,9,D,D,"After writing the letter 'D', write the letter 'D' next to it.",40715,581.pot,21,2069.6631954773698,453.33601263450174,0,1,0
+1,20,2,0,T,D,"After writing the letter 'D', start a new line and write the letter 'T'.",32381,350.pot,0,48.76881785275746,570.746044437659,1,0,0
+1,20,2,0,T,D,"After writing the letter 'D', start a new line and write the letter 'T'.",32381,350.pot,1,100.85225814989339,581.7869106904058,1,0,0
+1,20,2,0,T,D,"After writing the letter 'D', start a new line and write the letter 'T'.",32381,350.pot,2,183.1486975107211,588.4766134876013,1,0,0
+1,20,2,0,T,D,"After writing the letter 'D', start a new line and write the letter 'T'.",32381,350.pot,3,179.4361993074808,583.436346864524,1,0,0
+1,20,2,0,T,D,"After writing the letter 'D', start a new line and write the letter 'T'.",32381,350.pot,4,158.92992407769066,568.7679843542269,0,1,0
+1,20,2,0,T,D,"After writing the letter 'D', start a new line and write the letter 'T'.",32381,350.pot,5,134.278748397153,583.9450539537179,1,0,0
+1,20,2,0,T,D,"After writing the letter 'D', start a new line and write the letter 'T'.",32381,350.pot,6,131.94549374113262,588.7101103767671,1,0,0
+1,20,2,0,T,D,"After writing the letter 'D', start a new line and write the letter 'T'.",32381,350.pot,7,130.26133345483615,741.2420608786897,1,0,0
+1,20,2,0,T,D,"After writing the letter 'D', start a new line and write the letter 'T'.",32381,350.pot,8,122.95175685379675,719.597156112513,0,1,0
+1,21,2,1,I,T,"After writing the letter 'T', write the letter 'I' next to it.",30672,325.pot,0,276.8842961990971,573.1056988995343,1,0,0
+1,21,2,1,I,T,"After writing the letter 'T', write the letter 'I' next to it.",30672,325.pot,1,274.8149779445526,573.4746214364598,1,0,0
+1,21,2,1,I,T,"After writing the letter 'T', write the letter 'I' next to it.",30672,325.pot,2,295.8923981702074,571.9952800261303,1,0,0
+1,21,2,1,I,T,"After writing the letter 'T', write the letter 'I' next to it.",30672,325.pot,3,348.5317911712534,562.0251172440261,1,0,0
+1,21,2,1,I,T,"After writing the letter 'T', write the letter 'I' next to it.",30672,325.pot,4,337.0559837850094,563.1836004341991,0,1,0
+1,21,2,1,I,T,"After writing the letter 'T', write the letter 'I' next to it.",30672,325.pot,5,319.1292087633261,556.2278842329986,1,0,0
+1,21,2,1,I,T,"After writing the letter 'T', write the letter 'I' next to it.",30672,325.pot,6,317.7255106384419,560.4920369778116,1,0,0
+1,21,2,1,I,T,"After writing the letter 'T', write the letter 'I' next to it.",30672,325.pot,7,336.96955139004916,675.7059627355296,1,0,0
+1,21,2,1,I,T,"After writing the letter 'T', write the letter 'I' next to it.",30672,325.pot,8,338.4750001884,705.6209330077195,1,0,0
+1,21,2,1,I,T,"After writing the letter 'T', write the letter 'I' next to it.",30672,325.pot,9,329.96168181459166,725.5704515453906,1,0,0
+1,21,2,1,I,T,"After writing the letter 'T', write the letter 'I' next to it.",30672,325.pot,10,312.8756678251628,728.9804992788187,0,1,0
+1,21,2,1,I,T,"After writing the letter 'T', write the letter 'I' next to it.",30672,325.pot,11,266.5872248216173,750.5622924650506,1,0,0
+1,21,2,1,I,T,"After writing the letter 'T', write the letter 'I' next to it.",30672,325.pot,12,266.29727319605365,748.247849374522,1,0,0
+1,21,2,1,I,T,"After writing the letter 'T', write the letter 'I' next to it.",30672,325.pot,13,382.8637992037611,723.1035009032853,1,0,0
+1,21,2,1,I,T,"After writing the letter 'T', write the letter 'I' next to it.",30672,325.pot,14,414.882267897922,717.0745275406097,1,0,0
+1,21,2,1,I,T,"After writing the letter 'T', write the letter 'I' next to it.",30672,325.pot,15,416.4893076348066,721.3089274885609,0,1,0
+1,22,2,2,E,I,"After writing the letter 'I', write the letter 'E' next to it.",48254,703.pot,0,487.100193573978,612.1663945901443,1,0,0
+1,22,2,2,E,I,"After writing the letter 'I', write the letter 'E' next to it.",48254,703.pot,1,518.9395112715126,595.6632898843043,1,0,0
+1,22,2,2,E,I,"After writing the letter 'I', write the letter 'E' next to it.",48254,703.pot,2,565.5187798995482,581.9362506244214,1,0,0
+1,22,2,2,E,I,"After writing the letter 'I', write the letter 'E' next to it.",48254,703.pot,3,582.2576155181318,580.5346414825096,1,0,0
+1,22,2,2,E,I,"After writing the letter 'I', write the letter 'E' next to it.",48254,703.pot,4,577.2945632982553,583.1204216029768,0,1,0
+1,22,2,2,E,I,"After writing the letter 'I', write the letter 'E' next to it.",48254,703.pot,5,501.66353759971133,642.8274479899039,1,0,0
+1,22,2,2,E,I,"After writing the letter 'I', write the letter 'E' next to it.",48254,703.pot,6,491.366282134874,645.8340657691909,1,0,0
+1,22,2,2,E,I,"After writing the letter 'I', write the letter 'E' next to it.",48254,703.pot,7,546.2610822298291,629.2917714426209,1,0,0
+1,22,2,2,E,I,"After writing the letter 'I', write the letter 'E' next to it.",48254,703.pot,8,554.3940527656164,619.4265331145638,0,1,0
+1,22,2,2,E,I,"After writing the letter 'I', write the letter 'E' next to it.",48254,703.pot,9,504.41592146778316,596.5246651293077,1,0,0
+1,22,2,2,E,I,"After writing the letter 'I', write the letter 'E' next to it.",48254,703.pot,10,498.49866002668807,598.242712468233,1,0,0
+1,22,2,2,E,I,"After writing the letter 'I', write the letter 'E' next to it.",48254,703.pot,11,502.81424783536414,600.1042007125214,1,0,0
+1,22,2,2,E,I,"After writing the letter 'I', write the letter 'E' next to it.",48254,703.pot,12,502.26269666601047,596.8911921061244,1,0,0
+1,22,2,2,E,I,"After writing the letter 'I', write the letter 'E' next to it.",48254,703.pot,13,483.20207143109405,627.9001750066136,1,0,0
+1,22,2,2,E,I,"After writing the letter 'I', write the letter 'E' next to it.",48254,703.pot,14,488.9065259574321,643.3461401177425,1,0,0
+1,22,2,2,E,I,"After writing the letter 'I', write the letter 'E' next to it.",48254,703.pot,15,478.5497432653891,702.5344024612915,1,0,0
+1,22,2,2,E,I,"After writing the letter 'I', write the letter 'E' next to it.",48254,703.pot,16,475.67085200115287,710.8901631984061,1,0,0
+1,22,2,2,E,I,"After writing the letter 'I', write the letter 'E' next to it.",48254,703.pot,17,530.5818074575108,719.7524188906564,1,0,0
+1,22,2,2,E,I,"After writing the letter 'I', write the letter 'E' next to it.",48254,703.pot,18,573.9142505746645,716.9449099046402,1,0,0
+1,22,2,2,E,I,"After writing the letter 'I', write the letter 'E' next to it.",48254,703.pot,19,629.4104211472022,702.4908807070263,0,1,0
+1,23,2,3,I,E,"After writing the letter 'E', write the letter 'I' next to it.",20157,1224.pot,0,749.1279235400084,576.6966889311461,1,0,0
+1,23,2,3,I,E,"After writing the letter 'E', write the letter 'I' next to it.",20157,1224.pot,1,781.8954734423289,577.8194516737587,1,0,0
+1,23,2,3,I,E,"After writing the letter 'E', write the letter 'I' next to it.",20157,1224.pot,2,815.283368806322,563.1098532084559,1,0,0
+1,23,2,3,I,E,"After writing the letter 'E', write the letter 'I' next to it.",20157,1224.pot,3,788.4619053572347,577.9670691914722,1,0,0
+1,23,2,3,I,E,"After writing the letter 'E', write the letter 'I' next to it.",20157,1224.pot,4,780.7201487182185,667.1786013441002,1,0,0
+1,23,2,3,I,E,"After writing the letter 'E', write the letter 'I' next to it.",20157,1224.pot,5,761.5622456871899,736.4797104710735,1,0,0
+1,23,2,3,I,E,"After writing the letter 'E', write the letter 'I' next to it.",20157,1224.pot,6,750.0678060044748,749.4233201628554,1,0,0
+1,23,2,3,I,E,"After writing the letter 'E', write the letter 'I' next to it.",20157,1224.pot,7,726.3757246442241,745.631107316856,1,0,0
+1,23,2,3,I,E,"After writing the letter 'E', write the letter 'I' next to it.",20157,1224.pot,8,810.3159862847973,752.747008611525,1,0,0
+1,23,2,3,I,E,"After writing the letter 'E', write the letter 'I' next to it.",20157,1224.pot,9,808.6964489213226,745.4553128659062,1,0,0
+1,23,2,3,I,E,"After writing the letter 'E', write the letter 'I' next to it.",20157,1224.pot,10,798.2389556279728,742.8919921791805,0,1,0
+1,24,2,4,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,0,1003.015144619163,607.3508358784156,1,0,0
+1,24,2,4,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,1,1005.8802988971815,599.2481079794862,1,0,0
+1,24,2,4,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,2,1001.8738057605865,596.905361966232,1,0,0
+1,24,2,4,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,3,990.0954980876016,587.3540984726601,1,0,0
+1,24,2,4,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,4,971.2892870146728,589.2084827950674,1,0,0
+1,24,2,4,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,5,931.4384202424392,620.3128409730931,1,0,0
+1,24,2,4,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,6,920.7492457156964,647.2336509123232,1,0,0
+1,24,2,4,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,7,911.6352813853816,675.7863191575565,1,0,0
+1,24,2,4,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,8,913.9233496015869,697.5502007097909,1,0,0
+1,24,2,4,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,9,924.6609412859839,708.5101298409417,1,0,0
+1,24,2,4,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,10,939.206166609478,721.2157926116391,1,0,0
+1,24,2,4,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,11,982.3033013372806,717.4388359380652,1,0,0
+1,24,2,4,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,12,1044.3988773995852,692.9341947551263,1,0,0
+1,24,2,4,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,13,1063.869535939434,669.2570669673503,1,0,0
+1,24,2,4,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,14,1074.5204992626127,641.4502356258591,0,1,0
+1,25,2,5,T,C,"After writing the letter 'C', write the letter 'T' next to it.",9208,106.pot,0,1134.1678095447708,563.2414855553554,1,0,0
+1,25,2,5,T,C,"After writing the letter 'C', write the letter 'T' next to it.",9208,106.pot,1,1209.0151258982478,567.7702469057378,1,0,0
+1,25,2,5,T,C,"After writing the letter 'C', write the letter 'T' next to it.",9208,106.pot,2,1290.020570636735,564.5321501617424,1,0,0
+1,25,2,5,T,C,"After writing the letter 'C', write the letter 'T' next to it.",9208,106.pot,3,1277.507211556739,557.7464555212676,0,1,0
+1,25,2,5,T,C,"After writing the letter 'C', write the letter 'T' next to it.",9208,106.pot,4,1223.5212961167229,579.7541522815742,1,0,0
+1,25,2,5,T,C,"After writing the letter 'C', write the letter 'T' next to it.",9208,106.pot,5,1215.7134180946707,707.2711839220497,1,0,0
+1,25,2,5,T,C,"After writing the letter 'C', write the letter 'T' next to it.",9208,106.pot,6,1212.0659534418082,721.9528516277371,1,0,0
+1,25,2,5,T,C,"After writing the letter 'C', write the letter 'T' next to it.",9208,106.pot,7,1212.2893483375803,731.9831998372533,1,0,0
+1,25,2,5,T,C,"After writing the letter 'C', write the letter 'T' next to it.",9208,106.pot,8,1208.5688977832592,725.6958990952915,0,1,0
+1,26,2,6,O,T,"After writing the letter 'T', write the letter 'O' next to it.",40817,583.pot,0,1429.7497790452253,574.198815330848,1,0,0
+1,26,2,6,O,T,"After writing the letter 'T', write the letter 'O' next to it.",40817,583.pot,1,1432.0616160738937,565.7238172677135,1,0,0
+1,26,2,6,O,T,"After writing the letter 'T', write the letter 'O' next to it.",40817,583.pot,2,1428.1819877597422,561.3901659121143,1,0,0
+1,26,2,6,O,T,"After writing the letter 'T', write the letter 'O' next to it.",40817,583.pot,3,1403.7503023636677,583.0611251925818,1,0,0
+1,26,2,6,O,T,"After writing the letter 'T', write the letter 'O' next to it.",40817,583.pot,4,1361.9034398769406,677.4487142597859,1,0,0
+1,26,2,6,O,T,"After writing the letter 'T', write the letter 'O' next to it.",40817,583.pot,5,1359.769514825153,714.5562335977253,1,0,0
+1,26,2,6,O,T,"After writing the letter 'T', write the letter 'O' next to it.",40817,583.pot,6,1362.5190903756816,731.5102871971274,1,0,0
+1,26,2,6,O,T,"After writing the letter 'T', write the letter 'O' next to it.",40817,583.pot,7,1379.51860796354,739.8185013995933,1,0,0
+1,26,2,6,O,T,"After writing the letter 'T', write the letter 'O' next to it.",40817,583.pot,8,1409.3189993169055,735.4277846644329,1,0,0
+1,26,2,6,O,T,"After writing the letter 'T', write the letter 'O' next to it.",40817,583.pot,9,1439.2180984759016,719.406476405468,1,0,0
+1,26,2,6,O,T,"After writing the letter 'T', write the letter 'O' next to it.",40817,583.pot,10,1465.7159099748797,690.175022296122,1,0,0
+1,26,2,6,O,T,"After writing the letter 'T', write the letter 'O' next to it.",40817,583.pot,11,1490.589099594022,638.2252812198657,1,0,0
+1,26,2,6,O,T,"After writing the letter 'T', write the letter 'O' next to it.",40817,583.pot,12,1490.0659203060093,608.6172737749423,1,0,0
+1,26,2,6,O,T,"After writing the letter 'T', write the letter 'O' next to it.",40817,583.pot,13,1467.370434140654,565.1263553958877,1,0,0
+1,26,2,6,O,T,"After writing the letter 'T', write the letter 'O' next to it.",40817,583.pot,14,1460.9137294062227,552.8030801100934,1,0,0
+1,26,2,6,O,T,"After writing the letter 'T', write the letter 'O' next to it.",40817,583.pot,15,1443.1015876628048,553.5648939931344,1,0,0
+1,26,2,6,O,T,"After writing the letter 'T', write the letter 'O' next to it.",40817,583.pot,16,1425.6092388205975,550.0520472964128,0,1,0
+1,27,2,7,O,O,"After writing the letter 'O', write the letter 'O' next to it.",425,019.pot,0,1658.6009223316987,555.8897450470209,1,0,0
+1,27,2,7,O,O,"After writing the letter 'O', write the letter 'O' next to it.",425,019.pot,1,1600.9253141737613,701.0433678545407,1,0,0
+1,27,2,7,O,O,"After writing the letter 'O', write the letter 'O' next to it.",425,019.pot,2,1598.6834191170774,721.5453542001497,1,0,0
+1,27,2,7,O,O,"After writing the letter 'O', write the letter 'O' next to it.",425,019.pot,3,1614.3879404497268,732.5532489509784,1,0,0
+1,27,2,7,O,O,"After writing the letter 'O', write the letter 'O' next to it.",425,019.pot,4,1661.6589733571532,710.8680144397119,1,0,0
+1,27,2,7,O,O,"After writing the letter 'O', write the letter 'O' next to it.",425,019.pot,5,1705.99238103038,628.2838025256273,1,0,0
+1,27,2,7,O,O,"After writing the letter 'O', write the letter 'O' next to it.",425,019.pot,6,1709.7448245721343,581.1467503282687,1,0,0
+1,27,2,7,O,O,"After writing the letter 'O', write the letter 'O' next to it.",425,019.pot,7,1686.660259010272,558.8415975098375,1,0,0
+1,27,2,7,O,O,"After writing the letter 'O', write the letter 'O' next to it.",425,019.pot,8,1667.3447635463378,563.7343990288351,1,0,0
+1,27,2,7,O,O,"After writing the letter 'O', write the letter 'O' next to it.",425,019.pot,9,1655.2298066490084,567.096653385483,1,0,0
+1,27,2,7,O,O,"After writing the letter 'O', write the letter 'O' next to it.",425,019.pot,10,1623.6749143413454,596.7065450772423,0,1,0
+1,28,2,8,O,O,"After writing the letter 'O', write the letter 'O' next to it.",425,019.pot,0,1875.2418647414493,542.7226097277181,1,0,0
+1,28,2,8,O,O,"After writing the letter 'O', write the letter 'O' next to it.",425,019.pot,1,1815.158600880213,709.9704610475176,1,0,0
+1,28,2,8,O,O,"After writing the letter 'O', write the letter 'O' next to it.",425,019.pot,2,1815.750134656777,732.3026296688099,1,0,0
+1,28,2,8,O,O,"After writing the letter 'O', write the letter 'O' next to it.",425,019.pot,3,1834.6292618414263,747.2882446851468,1,0,0
+1,28,2,8,O,O,"After writing the letter 'O', write the letter 'O' next to it.",425,019.pot,4,1881.4615334111206,718.9118755030993,1,0,0
+1,28,2,8,O,O,"After writing the letter 'O', write the letter 'O' next to it.",425,019.pot,5,1931.0565855393966,625.7919963798751,1,0,0
+1,28,2,8,O,O,"After writing the letter 'O', write the letter 'O' next to it.",425,019.pot,6,1927.2681149745881,565.7045728672274,1,0,0
+1,28,2,8,O,O,"After writing the letter 'O', write the letter 'O' next to it.",425,019.pot,7,1902.923287934673,543.5648748735981,1,0,0
+1,28,2,8,O,O,"After writing the letter 'O', write the letter 'O' next to it.",425,019.pot,8,1881.115350657361,547.8828129034986,1,0,0
+1,28,2,8,O,O,"After writing the letter 'O', write the letter 'O' next to it.",425,019.pot,9,1871.3427975260254,557.2464184411178,1,0,0
+1,28,2,8,O,O,"After writing the letter 'O', write the letter 'O' next to it.",425,019.pot,10,1838.595735721392,589.4643547761532,0,1,0
+1,29,2,9,T,O,"After writing the letter 'O', write the letter 'T' next to it.",13953,1131.pot,0,2049.566304900743,577.9988882776438,1,0,0
+1,29,2,9,T,O,"After writing the letter 'O', write the letter 'T' next to it.",13953,1131.pot,1,2074.6059371963315,574.8162390144765,1,0,0
+1,29,2,9,T,O,"After writing the letter 'O', write the letter 'T' next to it.",13953,1131.pot,2,2130.826653898634,560.6538404612885,1,0,0
+1,29,2,9,T,O,"After writing the letter 'O', write the letter 'T' next to it.",13953,1131.pot,3,2112.7658018810803,567.3305345890416,0,1,0
+1,29,2,9,T,O,"After writing the letter 'O', write the letter 'T' next to it.",13953,1131.pot,4,2095.9277291409735,568.0066568792803,1,0,0
+1,29,2,9,T,O,"After writing the letter 'O', write the letter 'T' next to it.",13953,1131.pot,5,2079.356151629594,724.5904131161178,1,0,0
+1,29,2,9,T,O,"After writing the letter 'O', write the letter 'T' next to it.",13953,1131.pot,6,2073.9112838100727,743.3138666092923,0,1,0
+1,30,3,0,C,T,"After writing the letter 'T', start a new line and write the letter 'C'.",48454,706.pot,0,137.2133195993618,836.9215426093903,1,0,0
+1,30,3,0,C,T,"After writing the letter 'T', start a new line and write the letter 'C'.",48454,706.pot,1,127.20823881438788,826.35487102807,1,0,0
+1,30,3,0,C,T,"After writing the letter 'T', start a new line and write the letter 'C'.",48454,706.pot,2,93.29741335033104,819.0014405905482,1,0,0
+1,30,3,0,C,T,"After writing the letter 'T', start a new line and write the letter 'C'.",48454,706.pot,3,67.62661217376096,855.7467881056758,1,0,0
+1,30,3,0,C,T,"After writing the letter 'T', start a new line and write the letter 'C'.",48454,706.pot,4,44.927186758352015,948.819431558164,1,0,0
+1,30,3,0,C,T,"After writing the letter 'T', start a new line and write the letter 'C'.",48454,706.pot,5,49.50430067321456,988.5273747625646,1,0,0
+1,30,3,0,C,T,"After writing the letter 'T', start a new line and write the letter 'C'.",48454,706.pot,6,66.26863902961762,1007.0519360555958,1,0,0
+1,30,3,0,C,T,"After writing the letter 'T', start a new line and write the letter 'C'.",48454,706.pot,7,85.86320686056725,1012.4982786603945,1,0,0
+1,30,3,0,C,T,"After writing the letter 'T', start a new line and write the letter 'C'.",48454,706.pot,8,117.25773413347157,999.1418625187817,1,0,0
+1,30,3,0,C,T,"After writing the letter 'T', start a new line and write the letter 'C'.",48454,706.pot,9,163.40594615382062,952.4426128003488,0,1,0
+1,31,3,1,A,C,"After writing the letter 'C', write the letter 'A' next to it.",12194,1102.pot,0,344.73093801814696,812.6170525245001,1,0,0
+1,31,3,1,A,C,"After writing the letter 'C', write the letter 'A' next to it.",12194,1102.pot,1,339.2009121697445,812.8556779547815,1,0,0
+1,31,3,1,A,C,"After writing the letter 'C', write the letter 'A' next to it.",12194,1102.pot,2,289.2643714586763,931.6674871756368,1,0,0
+1,31,3,1,A,C,"After writing the letter 'C', write the letter 'A' next to it.",12194,1102.pot,3,259.10807195217495,1011.7821798389803,1,0,0
+1,31,3,1,A,C,"After writing the letter 'C', write the letter 'A' next to it.",12194,1102.pot,4,270.5715166353606,986.3863457690145,0,1,0
+1,31,3,1,A,C,"After writing the letter 'C', write the letter 'A' next to it.",12194,1102.pot,5,345.90229627063945,814.5384143409063,1,0,0
+1,31,3,1,A,C,"After writing the letter 'C', write the letter 'A' next to it.",12194,1102.pot,6,347.5800777822885,812.648734125232,1,0,0
+1,31,3,1,A,C,"After writing the letter 'C', write the letter 'A' next to it.",12194,1102.pot,7,362.5669547511078,834.0441482447852,1,0,0
+1,31,3,1,A,C,"After writing the letter 'C', write the letter 'A' next to it.",12194,1102.pot,8,374.02378008390895,893.6772942216304,1,0,0
+1,31,3,1,A,C,"After writing the letter 'C', write the letter 'A' next to it.",12194,1102.pot,9,388.6801234661152,990.5536636832558,1,0,0
+1,31,3,1,A,C,"After writing the letter 'C', write the letter 'A' next to it.",12194,1102.pot,10,384.212288037608,993.6905912950613,1,0,0
+1,31,3,1,A,C,"After writing the letter 'C', write the letter 'A' next to it.",12194,1102.pot,11,368.5084114532018,986.8777290501228,0,1,0
+1,31,3,1,A,C,"After writing the letter 'C', write the letter 'A' next to it.",12194,1102.pot,12,314.929952107918,928.2465009308232,1,0,0
+1,31,3,1,A,C,"After writing the letter 'C', write the letter 'A' next to it.",12194,1102.pot,13,310.60893652200025,926.2201572924638,1,0,0
+1,31,3,1,A,C,"After writing the letter 'C', write the letter 'A' next to it.",12194,1102.pot,14,343.3527871547184,925.3590555121991,1,0,0
+1,31,3,1,A,C,"After writing the letter 'C', write the letter 'A' next to it.",12194,1102.pot,15,374.22837316318515,906.160927280017,1,0,0
+1,31,3,1,A,C,"After writing the letter 'C', write the letter 'A' next to it.",12194,1102.pot,16,391.89417549476866,903.1881120948827,1,0,0
+1,31,3,1,A,C,"After writing the letter 'C', write the letter 'A' next to it.",12194,1102.pot,17,397.6990778675723,890.8642496203955,0,1,0
+1,32,3,2,A,A,"After writing the letter 'A', write the letter 'A' next to it.",23510,175.pot,0,565.5371282827894,813.1381108241653,1,0,0
+1,32,3,2,A,A,"After writing the letter 'A', write the letter 'A' next to it.",23510,175.pot,1,562.4899840643955,807.5696477002637,1,0,0
+1,32,3,2,A,A,"After writing the letter 'A', write the letter 'A' next to it.",23510,175.pot,2,564.0947913375953,808.2469851249216,1,0,0
+1,32,3,2,A,A,"After writing the letter 'A', write the letter 'A' next to it.",23510,175.pot,3,541.3209872866444,890.5507437075898,1,0,0
+1,32,3,2,A,A,"After writing the letter 'A', write the letter 'A' next to it.",23510,175.pot,4,494.59499138662727,988.3076970002726,1,0,0
+1,32,3,2,A,A,"After writing the letter 'A', write the letter 'A' next to it.",23510,175.pot,5,494.33252541435365,971.4085824945541,0,1,0
+1,32,3,2,A,A,"After writing the letter 'A', write the letter 'A' next to it.",23510,175.pot,6,574.0808548695118,830.139353312001,1,0,0
+1,32,3,2,A,A,"After writing the letter 'A', write the letter 'A' next to it.",23510,175.pot,7,574.9644366336942,830.3589517960811,1,0,0
+1,32,3,2,A,A,"After writing the letter 'A', write the letter 'A' next to it.",23510,175.pot,8,578.6269095867742,825.4347965791284,1,0,0
+1,32,3,2,A,A,"After writing the letter 'A', write the letter 'A' next to it.",23510,175.pot,9,594.484375057878,849.6525084547883,1,0,0
+1,32,3,2,A,A,"After writing the letter 'A', write the letter 'A' next to it.",23510,175.pot,10,606.8219535122403,936.4933876741006,1,0,0
+1,32,3,2,A,A,"After writing the letter 'A', write the letter 'A' next to it.",23510,175.pot,11,603.7473495974921,978.5480441247411,1,0,0
+1,32,3,2,A,A,"After writing the letter 'A', write the letter 'A' next to it.",23510,175.pot,12,597.8418814067572,998.7094788396428,1,0,0
+1,32,3,2,A,A,"After writing the letter 'A', write the letter 'A' next to it.",23510,175.pot,13,584.6922508326517,1003.3040377862649,1,0,0
+1,32,3,2,A,A,"After writing the letter 'A', write the letter 'A' next to it.",23510,175.pot,14,568.1725499493434,992.6314443340007,0,1,0
+1,32,3,2,A,A,"After writing the letter 'A', write the letter 'A' next to it.",23510,175.pot,15,535.3942561653898,924.2993791409746,1,0,0
+1,32,3,2,A,A,"After writing the letter 'A', write the letter 'A' next to it.",23510,175.pot,16,525.1697673098664,920.6537060023569,1,0,0
+1,32,3,2,A,A,"After writing the letter 'A', write the letter 'A' next to it.",23510,175.pot,17,571.6471436225719,922.3941902235174,1,0,0
+1,32,3,2,A,A,"After writing the letter 'A', write the letter 'A' next to it.",23510,175.pot,18,602.2633154205843,915.1203608827389,1,0,0
+1,32,3,2,A,A,"After writing the letter 'A', write the letter 'A' next to it.",23510,175.pot,19,591.0106113815455,891.0161071432757,0,1,0
+1,33,3,3,U,A,"After writing the letter 'A', write the letter 'U' next to it.",11833,1101.pot,0,716.348779255398,829.4848936656005,1,0,0
+1,33,3,3,U,A,"After writing the letter 'A', write the letter 'U' next to it.",11833,1101.pot,1,711.9635720730845,876.5528609129942,1,0,0
+1,33,3,3,U,A,"After writing the letter 'A', write the letter 'U' next to it.",11833,1101.pot,2,685.5305780043198,931.094226128165,1,0,0
+1,33,3,3,U,A,"After writing the letter 'A', write the letter 'U' next to it.",11833,1101.pot,3,683.5240864577745,952.2952819154018,1,0,0
+1,33,3,3,U,A,"After writing the letter 'A', write the letter 'U' next to it.",11833,1101.pot,4,689.716099734587,975.0849860553191,1,0,0
+1,33,3,3,U,A,"After writing the letter 'A', write the letter 'U' next to it.",11833,1101.pot,5,713.9371417563834,987.1283609153757,1,0,0
+1,33,3,3,U,A,"After writing the letter 'A', write the letter 'U' next to it.",11833,1101.pot,6,785.2654071309345,991.5787596217679,1,0,0
+1,33,3,3,U,A,"After writing the letter 'A', write the letter 'U' next to it.",11833,1101.pot,7,821.2346014760533,975.2591120884778,1,0,0
+1,33,3,3,U,A,"After writing the letter 'A', write the letter 'U' next to it.",11833,1101.pot,8,829.8849677026211,962.2495234789304,1,0,0
+1,33,3,3,U,A,"After writing the letter 'A', write the letter 'U' next to it.",11833,1101.pot,9,846.5104859838284,851.2886977881356,1,0,0
+1,33,3,3,U,A,"After writing the letter 'A', write the letter 'U' next to it.",11833,1101.pot,10,846.7883761228314,831.3337214214781,1,0,0
+1,33,3,3,U,A,"After writing the letter 'A', write the letter 'U' next to it.",11833,1101.pot,11,841.9872524976344,817.2277228711063,0,1,0
+1,34,3,4,C,U,"After writing the letter 'U', write the letter 'C' next to it.",25106,206.pot,0,999.8717717837998,846.3217230750539,1,0,0
+1,34,3,4,C,U,"After writing the letter 'U', write the letter 'C' next to it.",25106,206.pot,1,975.6815861419019,859.3593854636974,1,0,0
+1,34,3,4,C,U,"After writing the letter 'U', write the letter 'C' next to it.",25106,206.pot,2,931.2753283933353,915.4324937650732,1,0,0
+1,34,3,4,C,U,"After writing the letter 'U', write the letter 'C' next to it.",25106,206.pot,3,918.9391431238313,949.1201545593879,1,0,0
+1,34,3,4,C,U,"After writing the letter 'U', write the letter 'C' next to it.",25106,206.pot,4,924.1554571836208,969.6028646988232,1,0,0
+1,34,3,4,C,U,"After writing the letter 'U', write the letter 'C' next to it.",25106,206.pot,5,960.9021130579953,981.8903960141647,1,0,0
+1,34,3,4,C,U,"After writing the letter 'U', write the letter 'C' next to it.",25106,206.pot,6,1014.1415533282517,973.2873020743431,1,0,0
+1,34,3,4,C,U,"After writing the letter 'U', write the letter 'C' next to it.",25106,206.pot,7,1062.900253758864,953.306162492276,0,1,0
+1,35,3,5,U,C,"After writing the letter 'C', write the letter 'U' next to it.",43899,633.pot,0,1151.9329600962296,848.3840803769976,1,0,0
+1,35,3,5,U,C,"After writing the letter 'C', write the letter 'U' next to it.",43899,633.pot,1,1155.0384663997816,851.3672955393505,1,0,0
+1,35,3,5,U,C,"After writing the letter 'C', write the letter 'U' next to it.",43899,633.pot,2,1147.4334162395846,950.6230276398005,1,0,0
+1,35,3,5,U,C,"After writing the letter 'C', write the letter 'U' next to it.",43899,633.pot,3,1153.2787414917698,976.7950999864856,1,0,0
+1,35,3,5,U,C,"After writing the letter 'C', write the letter 'U' next to it.",43899,633.pot,4,1164.4888060633396,1000.365424461263,1,0,0
+1,35,3,5,U,C,"After writing the letter 'C', write the letter 'U' next to it.",43899,633.pot,5,1181.3522011052432,1006.217049540806,1,0,0
+1,35,3,5,U,C,"After writing the letter 'C', write the letter 'U' next to it.",43899,633.pot,6,1232.3181324851075,1002.4639367557779,1,0,0
+1,35,3,5,U,C,"After writing the letter 'C', write the letter 'U' next to it.",43899,633.pot,7,1258.0696231437382,974.0071602487199,1,0,0
+1,35,3,5,U,C,"After writing the letter 'C', write the letter 'U' next to it.",43899,633.pot,8,1268.2438043422906,895.7751478373474,1,0,0
+1,35,3,5,U,C,"After writing the letter 'C', write the letter 'U' next to it.",43899,633.pot,9,1263.4101035730191,841.6649795973805,1,0,0
+1,35,3,5,U,C,"After writing the letter 'C', write the letter 'U' next to it.",43899,633.pot,10,1254.7897994680923,837.6150135010566,1,0,0
+1,35,3,5,U,C,"After writing the letter 'C', write the letter 'U' next to it.",43899,633.pot,11,1224.1041391479012,801.2386860946957,0,1,0
+1,36,3,6,C,U,"After writing the letter 'U', write the letter 'C' next to it.",27364,262.pot,0,1475.1097794081602,818.1627157278155,1,0,0
+1,36,3,6,C,U,"After writing the letter 'U', write the letter 'C' next to it.",27364,262.pot,1,1465.2648208314956,811.1115897980272,1,0,0
+1,36,3,6,C,U,"After writing the letter 'U', write the letter 'C' next to it.",27364,262.pot,2,1450.2627301711914,810.6536281170967,1,0,0
+1,36,3,6,C,U,"After writing the letter 'U', write the letter 'C' next to it.",27364,262.pot,3,1399.55747036709,835.1462766337401,1,0,0
+1,36,3,6,C,U,"After writing the letter 'U', write the letter 'C' next to it.",27364,262.pot,4,1363.6629650280222,885.4069000582111,1,0,0
+1,36,3,6,C,U,"After writing the letter 'U', write the letter 'C' next to it.",27364,262.pot,5,1358.0099004241015,942.5882606119065,1,0,0
+1,36,3,6,C,U,"After writing the letter 'U', write the letter 'C' next to it.",27364,262.pot,6,1387.5416685329092,994.1108843552433,1,0,0
+1,36,3,6,C,U,"After writing the letter 'U', write the letter 'C' next to it.",27364,262.pot,7,1435.1891823333438,1008.8101449178137,1,0,0
+1,36,3,6,C,U,"After writing the letter 'U', write the letter 'C' next to it.",27364,262.pot,8,1495.9317025730597,1004.7978214039606,0,1,0
+1,37,3,7,O,C,"After writing the letter 'C', write the letter 'O' next to it.",425,019.pot,0,1653.8970057287368,802.563362982486,1,0,0
+1,37,3,7,O,C,"After writing the letter 'C', write the letter 'O' next to it.",425,019.pot,1,1586.310557554467,967.9101092406902,1,0,0
+1,37,3,7,O,C,"After writing the letter 'C', write the letter 'O' next to it.",425,019.pot,2,1588.4040434039598,992.1901958103517,1,0,0
+1,37,3,7,O,C,"After writing the letter 'C', write the letter 'O' next to it.",425,019.pot,3,1607.2196945829278,1006.5428209042233,1,0,0
+1,37,3,7,O,C,"After writing the letter 'C', write the letter 'O' next to it.",425,019.pot,4,1656.8346104523102,983.9019074010635,1,0,0
+1,37,3,7,O,C,"After writing the letter 'C', write the letter 'O' next to it.",425,019.pot,5,1704.4704991282313,887.3516586228138,1,0,0
+1,37,3,7,O,C,"After writing the letter 'C', write the letter 'O' next to it.",425,019.pot,6,1706.7315452613316,830.6741835273331,1,0,0
+1,37,3,7,O,C,"After writing the letter 'C', write the letter 'O' next to it.",425,019.pot,7,1684.0091467527684,807.2783514952192,1,0,0
+1,37,3,7,O,C,"After writing the letter 'C', write the letter 'O' next to it.",425,019.pot,8,1660.28225030188,811.126795222965,1,0,0
+1,37,3,7,O,C,"After writing the letter 'C', write the letter 'O' next to it.",425,019.pot,9,1648.5624792965766,814.8078706459129,1,0,0
+1,37,3,7,O,C,"After writing the letter 'C', write the letter 'O' next to it.",425,019.pot,10,1610.7450139412126,851.6715308130377,0,1,0
+1,38,3,8,U,O,"After writing the letter 'O', write the letter 'U' next to it.",24200,186.pot,0,1821.491179167625,828.9565151133619,1,0,0
+1,38,3,8,U,O,"After writing the letter 'O', write the letter 'U' next to it.",24200,186.pot,1,1821.4253344508586,825.6207527721559,1,0,0
+1,38,3,8,U,O,"After writing the letter 'O', write the letter 'U' next to it.",24200,186.pot,2,1822.363368196255,814.6945507041272,1,0,0
+1,38,3,8,U,O,"After writing the letter 'O', write the letter 'U' next to it.",24200,186.pot,3,1824.4902076304927,851.9600390284486,1,0,0
+1,38,3,8,U,O,"After writing the letter 'O', write the letter 'U' next to it.",24200,186.pot,4,1820.836998743099,883.7340582211264,1,0,0
+1,38,3,8,U,O,"After writing the letter 'O', write the letter 'U' next to it.",24200,186.pot,5,1832.550859115852,947.4066910159951,1,0,0
+1,38,3,8,U,O,"After writing the letter 'O', write the letter 'U' next to it.",24200,186.pot,6,1835.910438937332,970.4694706198388,1,0,0
+1,38,3,8,U,O,"After writing the letter 'O', write the letter 'U' next to it.",24200,186.pot,7,1846.5298812937056,1000.1627315466163,1,0,0
+1,38,3,8,U,O,"After writing the letter 'O', write the letter 'U' next to it.",24200,186.pot,8,1862.0032736433402,1002.0770535151487,1,0,0
+1,38,3,8,U,O,"After writing the letter 'O', write the letter 'U' next to it.",24200,186.pot,9,1883.6649703107478,982.5463962785481,1,0,0
+1,38,3,8,U,O,"After writing the letter 'O', write the letter 'U' next to it.",24200,186.pot,10,1904.6513058674993,933.7159174092252,1,0,0
+1,38,3,8,U,O,"After writing the letter 'O', write the letter 'U' next to it.",24200,186.pot,11,1915.449186597264,912.3517777919465,1,0,0
+1,38,3,8,U,O,"After writing the letter 'O', write the letter 'U' next to it.",24200,186.pot,12,1914.1871684386783,889.6283217591017,1,0,0
+1,38,3,8,U,O,"After writing the letter 'O', write the letter 'U' next to it.",24200,186.pot,13,1911.5563962709984,816.0933679224881,1,0,0
+1,38,3,8,U,O,"After writing the letter 'O', write the letter 'U' next to it.",24200,186.pot,14,1911.1802838272808,815.4665307705668,0,1,0
+1,39,3,9,U,U,"After writing the letter 'U', write the letter 'U' next to it.",31385,336.pot,0,2061.652075666079,871.6700620950927,1,0,0
+1,39,3,9,U,U,"After writing the letter 'U', write the letter 'U' next to it.",31385,336.pot,1,2056.585209964244,867.4040486256453,1,0,0
+1,39,3,9,U,U,"After writing the letter 'U', write the letter 'U' next to it.",31385,336.pot,2,2050.9795469634,886.2967000413429,1,0,0
+1,39,3,9,U,U,"After writing the letter 'U', write the letter 'U' next to it.",31385,336.pot,3,2035.0234661642737,955.1805045069208,1,0,0
+1,39,3,9,U,U,"After writing the letter 'U', write the letter 'U' next to it.",31385,336.pot,4,2031.5338349742167,982.7016181720468,1,0,0
+1,39,3,9,U,U,"After writing the letter 'U', write the letter 'U' next to it.",31385,336.pot,5,2035.1142801883839,994.1932644565995,1,0,0
+1,39,3,9,U,U,"After writing the letter 'U', write the letter 'U' next to it.",31385,336.pot,6,2048.8890768054744,999.8908420464126,1,0,0
+1,39,3,9,U,U,"After writing the letter 'U', write the letter 'U' next to it.",31385,336.pot,7,2065.9017256504753,1004.5159632020318,1,0,0
+1,39,3,9,U,U,"After writing the letter 'U', write the letter 'U' next to it.",31385,336.pot,8,2106.6694582897762,978.5591316392663,1,0,0
+1,39,3,9,U,U,"After writing the letter 'U', write the letter 'U' next to it.",31385,336.pot,9,2138.5743828193426,945.2611429975193,1,0,0
+1,39,3,9,U,U,"After writing the letter 'U', write the letter 'U' next to it.",31385,336.pot,10,2148.6949472110064,906.7540878098746,1,0,0
+1,39,3,9,U,U,"After writing the letter 'U', write the letter 'U' next to it.",31385,336.pot,11,2154.108750562887,844.9275322691464,1,0,0
+1,39,3,9,U,U,"After writing the letter 'U', write the letter 'U' next to it.",31385,336.pot,12,2144.669163238679,816.0582837440497,1,0,0
+1,39,3,9,U,U,"After writing the letter 'U', write the letter 'U' next to it.",31385,336.pot,13,2149.6836056688167,816.823772361791,1,0,0
+1,39,3,9,U,U,"After writing the letter 'U', write the letter 'U' next to it.",31385,336.pot,14,2154.5361397680554,822.6905472774396,0,1,0
+1,40,4,0,A,U,"After writing the letter 'U', start a new line and write the letter 'A'.",21718,130.pot,0,96.08141433433892,1091.109538671236,1,0,0
+1,40,4,0,A,U,"After writing the letter 'U', start a new line and write the letter 'A'.",21718,130.pot,1,105.2744962771572,1088.1185895597032,1,0,0
+1,40,4,0,A,U,"After writing the letter 'U', start a new line and write the letter 'A'.",21718,130.pot,2,113.20261781489131,1097.039103707545,1,0,0
+1,40,4,0,A,U,"After writing the letter 'U', start a new line and write the letter 'A'.",21718,130.pot,3,104.83090035741499,1145.6418668966273,1,0,0
+1,40,4,0,A,U,"After writing the letter 'U', start a new line and write the letter 'A'.",21718,130.pot,4,90.58168425892069,1181.0265624457643,1,0,0
+1,40,4,0,A,U,"After writing the letter 'U', start a new line and write the letter 'A'.",21718,130.pot,5,59.077197024384255,1259.0705870027202,1,0,0
+1,40,4,0,A,U,"After writing the letter 'U', start a new line and write the letter 'A'.",21718,130.pot,6,51.8151326258061,1247.4956953323986,1,0,0
+1,40,4,0,A,U,"After writing the letter 'U', start a new line and write the letter 'A'.",21718,130.pot,7,59.596355557565765,1199.1321810056022,0,1,0
+1,40,4,0,A,U,"After writing the letter 'U', start a new line and write the letter 'A'.",21718,130.pot,8,122.33570710706029,1072.394493306693,1,0,0
+1,40,4,0,A,U,"After writing the letter 'U', start a new line and write the letter 'A'.",21718,130.pot,9,131.04021671984714,1081.0742556508746,1,0,0
+1,40,4,0,A,U,"After writing the letter 'U', start a new line and write the letter 'A'.",21718,130.pot,10,142.71386970418163,1097.948899728115,1,0,0
+1,40,4,0,A,U,"After writing the letter 'U', start a new line and write the letter 'A'.",21718,130.pot,11,156.66761968467299,1125.5545300233803,1,0,0
+1,40,4,0,A,U,"After writing the letter 'U', start a new line and write the letter 'A'.",21718,130.pot,12,179.0394423128263,1210.6811848543155,1,0,0
+1,40,4,0,A,U,"After writing the letter 'U', start a new line and write the letter 'A'.",21718,130.pot,13,179.98937973160292,1249.789512643684,1,0,0
+1,40,4,0,A,U,"After writing the letter 'U', start a new line and write the letter 'A'.",21718,130.pot,14,143.76844783277448,1213.460173825612,0,1,0
+1,40,4,0,A,U,"After writing the letter 'U', start a new line and write the letter 'A'.",21718,130.pot,15,75.89033042262328,1195.1889133966047,1,0,0
+1,40,4,0,A,U,"After writing the letter 'U', start a new line and write the letter 'A'.",21718,130.pot,16,143.5703463003298,1186.5195749590193,1,0,0
+1,40,4,0,A,U,"After writing the letter 'U', start a new line and write the letter 'A'.",21718,130.pot,17,167.68354010793908,1179.972599965835,0,1,0
+1,41,4,1,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,0,291.4065611298085,1122.1734846859506,1,0,0
+1,41,4,1,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,1,304.9923644167081,1106.2593472164283,1,0,0
+1,41,4,1,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,2,336.72981316330106,1090.5337295527358,1,0,0
+1,41,4,1,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,3,385.07442480159915,1079.8420544447615,0,1,0
+1,41,4,1,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,4,289.98930969268787,1183.0020896962521,1,0,0
+1,41,4,1,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,5,359.09724201611385,1168.7931717738195,1,0,0
+1,41,4,1,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,6,377.424538866668,1157.426841609097,1,0,0
+1,41,4,1,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,7,390.3271631817328,1138.2754297828474,0,1,0
+1,41,4,1,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,8,280.273191599161,1135.6760259456712,1,0,0
+1,41,4,1,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,9,280.2431024984506,1183.6268354980975,1,0,0
+1,41,4,1,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,10,264.60217718380613,1265.7528646577994,1,0,0
+1,41,4,1,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,11,271.02745021228,1274.4805912340917,1,0,0
+1,41,4,1,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,12,358.985631880573,1257.0749643997465,1,0,0
+1,41,4,1,E,A,"After writing the letter 'A', write the letter 'E' next to it.",23142,164.pot,13,389.2239414667156,1237.6135305778437,0,1,0
+1,42,4,2,C,E,"After writing the letter 'E', write the letter 'C' next to it.",17147,1178.pot,0,570.8494119836234,1084.8229838204818,1,0,0
+1,42,4,2,C,E,"After writing the letter 'E', write the letter 'C' next to it.",17147,1178.pot,1,562.2560897569554,1077.5584852769523,1,0,0
+1,42,4,2,C,E,"After writing the letter 'E', write the letter 'C' next to it.",17147,1178.pot,2,536.6692734972984,1082.9388512648723,1,0,0
+1,42,4,2,C,E,"After writing the letter 'E', write the letter 'C' next to it.",17147,1178.pot,3,499.40798452573927,1115.9778713782152,1,0,0
+1,42,4,2,C,E,"After writing the letter 'E', write the letter 'C' next to it.",17147,1178.pot,4,482.15490911796763,1147.4355970159454,1,0,0
+1,42,4,2,C,E,"After writing the letter 'E', write the letter 'C' next to it.",17147,1178.pot,5,470.13638794993534,1185.2865492050535,1,0,0
+1,42,4,2,C,E,"After writing the letter 'E', write the letter 'C' next to it.",17147,1178.pot,6,469.96468438777134,1244.2340841045043,1,0,0
+1,42,4,2,C,E,"After writing the letter 'E', write the letter 'C' next to it.",17147,1178.pot,7,477.567917657982,1257.1021483410068,1,0,0
+1,42,4,2,C,E,"After writing the letter 'E', write the letter 'C' next to it.",17147,1178.pot,8,537.3414777935709,1269.8431005262216,1,0,0
+1,42,4,2,C,E,"After writing the letter 'E', write the letter 'C' next to it.",17147,1178.pot,9,564.6363772137814,1252.876325039131,1,0,0
+1,42,4,2,C,E,"After writing the letter 'E', write the letter 'C' next to it.",17147,1178.pot,10,602.7907750797592,1234.5660527834043,1,0,0
+1,42,4,2,C,E,"After writing the letter 'E', write the letter 'C' next to it.",17147,1178.pot,11,630.4589126459547,1207.5346759308131,0,1,0
+1,43,4,3,D,C,"After writing the letter 'C', write the letter 'D' next to it.",1152,023.pot,0,719.686064835226,1089.503275980244,1,0,0
+1,43,4,3,D,C,"After writing the letter 'C', write the letter 'D' next to it.",1152,023.pot,1,720.6967099615488,1085.5818854866275,1,0,0
+1,43,4,3,D,C,"After writing the letter 'C', write the letter 'D' next to it.",1152,023.pot,2,730.3891688449496,1101.4798617084655,1,0,0
+1,43,4,3,D,C,"After writing the letter 'C', write the letter 'D' next to it.",1152,023.pot,3,727.5151128465054,1172.8226759221584,1,0,0
+1,43,4,3,D,C,"After writing the letter 'C', write the letter 'D' next to it.",1152,023.pot,4,723.5153880090025,1213.6317244231334,1,0,0
+1,43,4,3,D,C,"After writing the letter 'C', write the letter 'D' next to it.",1152,023.pot,5,708.8101016950542,1271.0507731499845,1,0,0
+1,43,4,3,D,C,"After writing the letter 'C', write the letter 'D' next to it.",1152,023.pot,6,699.1181342690643,1269.90781018625,0,1,0
+1,43,4,3,D,C,"After writing the letter 'C', write the letter 'D' next to it.",1152,023.pot,7,750.2199634973132,1070.301757531299,1,0,0
+1,43,4,3,D,C,"After writing the letter 'C', write the letter 'D' next to it.",1152,023.pot,8,760.2254240939365,1071.6444882443463,1,0,0
+1,43,4,3,D,C,"After writing the letter 'C', write the letter 'D' next to it.",1152,023.pot,9,794.2640480237105,1082.143249157021,1,0,0
+1,43,4,3,D,C,"After writing the letter 'C', write the letter 'D' next to it.",1152,023.pot,10,834.2134578020211,1116.8709729118805,1,0,0
+1,43,4,3,D,C,"After writing the letter 'C', write the letter 'D' next to it.",1152,023.pot,11,840.8669786267327,1140.3725188956787,1,0,0
+1,43,4,3,D,C,"After writing the letter 'C', write the letter 'D' next to it.",1152,023.pot,12,832.3425465983688,1164.2203238494428,1,0,0
+1,43,4,3,D,C,"After writing the letter 'C', write the letter 'D' next to it.",1152,023.pot,13,786.338505870563,1219.5025286678963,1,0,0
+1,43,4,3,D,C,"After writing the letter 'C', write the letter 'D' next to it.",1152,023.pot,14,750.2348269327024,1248.0187531176614,1,0,0
+1,43,4,3,D,C,"After writing the letter 'C', write the letter 'D' next to it.",1152,023.pot,15,710.9264232580385,1268.222108781008,1,0,0
+1,43,4,3,D,C,"After writing the letter 'C', write the letter 'D' next to it.",1152,023.pot,16,694.0987362224863,1273.0321473435272,1,0,0
+1,43,4,3,D,C,"After writing the letter 'C', write the letter 'D' next to it.",1152,023.pot,17,690.7170717415311,1266.2388818653237,0,1,0
+1,44,4,4,I,D,"After writing the letter 'D', write the letter 'I' next to it.",1167,036.pot,0,912.8249052297069,1077.8532742503664,1,0,0
+1,44,4,4,I,D,"After writing the letter 'D', write the letter 'I' next to it.",1167,036.pot,1,941.2168532876221,1087.7572524017817,1,0,0
+1,44,4,4,I,D,"After writing the letter 'D', write the letter 'I' next to it.",1167,036.pot,2,1013.6986573251961,1072.0565825379806,1,0,0
+1,44,4,4,I,D,"After writing the letter 'D', write the letter 'I' next to it.",1167,036.pot,3,1016.7054159762636,1078.2385280193548,1,0,0
+1,44,4,4,I,D,"After writing the letter 'D', write the letter 'I' next to it.",1167,036.pot,4,1010.9377812059689,1078.872670136305,0,1,0
+1,44,4,4,I,D,"After writing the letter 'D', write the letter 'I' next to it.",1167,036.pot,5,973.7790861391559,1082.7328736607037,1,0,0
+1,44,4,4,I,D,"After writing the letter 'D', write the letter 'I' next to it.",1167,036.pot,6,969.5926046598931,1134.1175575362654,1,0,0
+1,44,4,4,I,D,"After writing the letter 'D', write the letter 'I' next to it.",1167,036.pot,7,962.8983485937554,1263.2483406721306,1,0,0
+1,44,4,4,I,D,"After writing the letter 'D', write the letter 'I' next to it.",1167,036.pot,8,949.2328952557921,1261.922447897275,0,1,0
+1,44,4,4,I,D,"After writing the letter 'D', write the letter 'I' next to it.",1167,036.pot,9,936.314754388254,1258.0824763947926,1,0,0
+1,44,4,4,I,D,"After writing the letter 'D', write the letter 'I' next to it.",1167,036.pot,10,929.1127764111195,1265.1837106135056,1,0,0
+1,44,4,4,I,D,"After writing the letter 'D', write the letter 'I' next to it.",1167,036.pot,11,937.0984861827123,1269.043396402639,1,0,0
+1,44,4,4,I,D,"After writing the letter 'D', write the letter 'I' next to it.",1167,036.pot,12,992.7679825935847,1267.4478467599658,1,0,0
+1,44,4,4,I,D,"After writing the letter 'D', write the letter 'I' next to it.",1167,036.pot,13,1066.9267356590763,1262.1197719336333,1,0,0
+1,44,4,4,I,D,"After writing the letter 'D', write the letter 'I' next to it.",1167,036.pot,14,1061.446563189874,1259.1120711037195,0,1,0
+1,45,4,5,O,I,"After writing the letter 'I', write the letter 'O' next to it.",425,019.pot,0,1197.3305654233227,1081.5285859475557,1,0,0
+1,45,4,5,O,I,"After writing the letter 'I', write the letter 'O' next to it.",425,019.pot,1,1160.0639047549985,1239.1456636435785,1,0,0
+1,45,4,5,O,I,"After writing the letter 'I', write the letter 'O' next to it.",425,019.pot,2,1162.0095537990933,1257.8622376547835,1,0,0
+1,45,4,5,O,I,"After writing the letter 'I', write the letter 'O' next to it.",425,019.pot,3,1178.6439293391436,1267.1376945953643,1,0,0
+1,45,4,5,O,I,"After writing the letter 'I', write the letter 'O' next to it.",425,019.pot,4,1222.9753624494515,1240.2034340880173,1,0,0
+1,45,4,5,O,I,"After writing the letter 'I', write the letter 'O' next to it.",425,019.pot,5,1255.2213250161485,1150.4144080537205,1,0,0
+1,45,4,5,O,I,"After writing the letter 'I', write the letter 'O' next to it.",425,019.pot,6,1249.536461005841,1098.6236875151521,1,0,0
+1,45,4,5,O,I,"After writing the letter 'I', write the letter 'O' next to it.",425,019.pot,7,1223.9983794161114,1079.654250186429,1,0,0
+1,45,4,5,O,I,"After writing the letter 'I', write the letter 'O' next to it.",425,019.pot,8,1203.7814781410646,1087.6421946625194,1,0,0
+1,45,4,5,O,I,"After writing the letter 'I', write the letter 'O' next to it.",425,019.pot,9,1197.6042683481053,1089.0526379627634,1,0,0
+1,45,4,5,O,I,"After writing the letter 'I', write the letter 'O' next to it.",425,019.pot,10,1165.8249095309568,1127.531467257973,0,1,0
+1,46,4,6,T,O,"After writing the letter 'O', write the letter 'T' next to it.",30311,314.pot,0,1369.2697268305483,1092.5552542979747,1,0,0
+1,46,4,6,T,O,"After writing the letter 'O', write the letter 'T' next to it.",30311,314.pot,1,1391.0370896449458,1088.593457593365,1,0,0
+1,46,4,6,T,O,"After writing the letter 'O', write the letter 'T' next to it.",30311,314.pot,2,1475.4576279926455,1068.140825780536,1,0,0
+1,46,4,6,T,O,"After writing the letter 'O', write the letter 'T' next to it.",30311,314.pot,3,1475.3822017135822,1073.293427686169,1,0,0
+1,46,4,6,T,O,"After writing the letter 'O', write the letter 'T' next to it.",30311,314.pot,4,1460.847869585721,1074.1110829031265,0,1,0
+1,46,4,6,T,O,"After writing the letter 'O', write the letter 'T' next to it.",30311,314.pot,5,1431.3660339750793,1098.9807746975664,1,0,0
+1,46,4,6,T,O,"After writing the letter 'O', write the letter 'T' next to it.",30311,314.pot,6,1430.6079161210034,1106.5780952042314,1,0,0
+1,46,4,6,T,O,"After writing the letter 'O', write the letter 'T' next to it.",30311,314.pot,7,1431.207083210081,1213.9420545496969,1,0,0
+1,46,4,6,T,O,"After writing the letter 'O', write the letter 'T' next to it.",30311,314.pot,8,1435.6812098918283,1257.535488414546,1,0,0
+1,46,4,6,T,O,"After writing the letter 'O', write the letter 'T' next to it.",30311,314.pot,9,1444.477708587668,1258.6295759643963,0,1,0
+1,47,4,7,I,T,"After writing the letter 'T', write the letter 'I' next to it.",725,005.pot,0,1623.8937422718654,1088.3518962856322,1,0,0
+1,47,4,7,I,T,"After writing the letter 'T', write the letter 'I' next to it.",725,005.pot,1,1621.9037206646783,1081.8221957033625,1,0,0
+1,47,4,7,I,T,"After writing the letter 'T', write the letter 'I' next to it.",725,005.pot,2,1663.326866997074,1081.520521517639,1,0,0
+1,47,4,7,I,T,"After writing the letter 'T', write the letter 'I' next to it.",725,005.pot,3,1679.2780547945338,1075.5810685277352,1,0,0
+1,47,4,7,I,T,"After writing the letter 'T', write the letter 'I' next to it.",725,005.pot,4,1649.3751369505896,1080.1521260831146,1,0,0
+1,47,4,7,I,T,"After writing the letter 'T', write the letter 'I' next to it.",725,005.pot,5,1658.5255640365572,1158.823385134439,1,0,0
+1,47,4,7,I,T,"After writing the letter 'T', write the letter 'I' next to it.",725,005.pot,6,1654.7023964908071,1236.2901677672353,1,0,0
+1,47,4,7,I,T,"After writing the letter 'T', write the letter 'I' next to it.",725,005.pot,7,1652.3333813395902,1251.2401301314662,1,0,0
+1,47,4,7,I,T,"After writing the letter 'T', write the letter 'I' next to it.",725,005.pot,8,1625.953881889239,1251.7670670723742,1,0,0
+1,47,4,7,I,T,"After writing the letter 'T', write the letter 'I' next to it.",725,005.pot,9,1684.3826360943378,1248.1436932504987,1,0,0
+1,47,4,7,I,T,"After writing the letter 'T', write the letter 'I' next to it.",725,005.pot,10,1681.3662992491481,1248.2553005537777,1,0,0
+1,47,4,7,I,T,"After writing the letter 'T', write the letter 'I' next to it.",725,005.pot,11,1679.030270282524,1243.2096747711662,0,1,0
+1,48,4,8,I,I,"After writing the letter 'I', write the letter 'I' next to it.",20071,1222.pot,0,1845.600254044914,1092.213118483596,1,0,0
+1,48,4,8,I,I,"After writing the letter 'I', write the letter 'I' next to it.",20071,1222.pot,1,1845.3943101051589,1098.419250390084,1,0,0
+1,48,4,8,I,I,"After writing the letter 'I', write the letter 'I' next to it.",20071,1222.pot,2,1859.0866307087028,1095.6770682432725,1,0,0
+1,48,4,8,I,I,"After writing the letter 'I', write the letter 'I' next to it.",20071,1222.pot,3,1902.0875648870485,1084.434793316946,1,0,0
+1,48,4,8,I,I,"After writing the letter 'I', write the letter 'I' next to it.",20071,1222.pot,4,1902.9537815045608,1079.8772445614488,1,0,0
+1,48,4,8,I,I,"After writing the letter 'I', write the letter 'I' next to it.",20071,1222.pot,5,1886.223808216971,1082.8763622733522,0,1,0
+1,48,4,8,I,I,"After writing the letter 'I', write the letter 'I' next to it.",20071,1222.pot,6,1875.4515852979125,1100.5998285730493,1,0,0
+1,48,4,8,I,I,"After writing the letter 'I', write the letter 'I' next to it.",20071,1222.pot,7,1880.3657756591695,1104.1560016103347,1,0,0
+1,48,4,8,I,I,"After writing the letter 'I', write the letter 'I' next to it.",20071,1222.pot,8,1885.343428850965,1160.1782100440116,1,0,0
+1,48,4,8,I,I,"After writing the letter 'I', write the letter 'I' next to it.",20071,1222.pot,9,1881.4231410949033,1182.878120911188,1,0,0
+1,48,4,8,I,I,"After writing the letter 'I', write the letter 'I' next to it.",20071,1222.pot,10,1873.9246822937482,1247.9589041050845,1,0,0
+1,48,4,8,I,I,"After writing the letter 'I', write the letter 'I' next to it.",20071,1222.pot,11,1864.0851411194035,1239.7984072082622,1,0,0
+1,48,4,8,I,I,"After writing the letter 'I', write the letter 'I' next to it.",20071,1222.pot,12,1838.3630909803999,1253.34815045609,1,0,0
+1,48,4,8,I,I,"After writing the letter 'I', write the letter 'I' next to it.",20071,1222.pot,13,1883.2288832323359,1241.868561270894,1,0,0
+1,48,4,8,I,I,"After writing the letter 'I', write the letter 'I' next to it.",20071,1222.pot,14,1912.0125167868582,1244.5997836970726,1,0,0
+1,48,4,8,I,I,"After writing the letter 'I', write the letter 'I' next to it.",20071,1222.pot,15,1892.5071873644993,1238.9252597743032,0,1,0
+1,49,4,9,D,I,"After writing the letter 'I', write the letter 'D' next to it.",25149,206.pot,0,2078.5524162390047,1095.6715819911678,1,0,0
+1,49,4,9,D,I,"After writing the letter 'I', write the letter 'D' next to it.",25149,206.pot,1,2074.6915549810255,1103.3382129830077,1,0,0
+1,49,4,9,D,I,"After writing the letter 'I', write the letter 'D' next to it.",25149,206.pot,2,2034.0158428582997,1228.1993276858866,1,0,0
+1,49,4,9,D,I,"After writing the letter 'I', write the letter 'D' next to it.",25149,206.pot,3,2025.6287719259776,1238.02752419929,1,0,0
+1,49,4,9,D,I,"After writing the letter 'I', write the letter 'D' next to it.",25149,206.pot,4,2018.383968663169,1239.7873623429007,0,1,0
+1,49,4,9,D,I,"After writing the letter 'I', write the letter 'D' next to it.",25149,206.pot,5,2083.5738225645377,1092.6440598306324,1,0,0
+1,49,4,9,D,I,"After writing the letter 'I', write the letter 'D' next to it.",25149,206.pot,6,2114.086859398034,1089.0009149452594,1,0,0
+1,49,4,9,D,I,"After writing the letter 'I', write the letter 'D' next to it.",25149,206.pot,7,2133.7233930114944,1099.329995540044,1,0,0
+1,49,4,9,D,I,"After writing the letter 'I', write the letter 'D' next to it.",25149,206.pot,8,2145.898061257919,1115.022013780329,1,0,0
+1,49,4,9,D,I,"After writing the letter 'I', write the letter 'D' next to it.",25149,206.pot,9,2155.7568249133624,1144.4842294298367,1,0,0
+1,49,4,9,D,I,"After writing the letter 'I', write the letter 'D' next to it.",25149,206.pot,10,2156.760092432738,1176.089002400144,1,0,0
+1,49,4,9,D,I,"After writing the letter 'I', write the letter 'D' next to it.",25149,206.pot,11,2142.9555513226683,1196.8698583500486,1,0,0
+1,49,4,9,D,I,"After writing the letter 'I', write the letter 'D' next to it.",25149,206.pot,12,2118.007474150031,1219.3262321266916,1,0,0
+1,49,4,9,D,I,"After writing the letter 'I', write the letter 'D' next to it.",25149,206.pot,13,2084.7223128171477,1239.172661909594,1,0,0
+1,49,4,9,D,I,"After writing the letter 'I', write the letter 'D' next to it.",25149,206.pot,14,2040.1806510521044,1260.54813297817,1,0,0
+1,49,4,9,D,I,"After writing the letter 'I', write the letter 'D' next to it.",25149,206.pot,15,2027.2308364583698,1260.2349185877792,1,0,0
+1,49,4,9,D,I,"After writing the letter 'I', write the letter 'D' next to it.",25149,206.pot,16,2020.1168009365185,1239.897254526807,0,1,0
+1,50,5,0,U,D,"After writing the letter 'D', start a new line and write the letter 'U'.",30654,322.pot,0,63.73515552415511,1350.7074004446504,1,0,0
+1,50,5,0,U,D,"After writing the letter 'D', start a new line and write the letter 'U'.",30654,322.pot,1,57.83240741101908,1346.1257045006391,1,0,0
+1,50,5,0,U,D,"After writing the letter 'D', start a new line and write the letter 'U'.",30654,322.pot,2,38.462562231186446,1403.7610423467074,1,0,0
+1,50,5,0,U,D,"After writing the letter 'D', start a new line and write the letter 'U'.",30654,322.pot,3,32.64479651776788,1440.5817734355328,1,0,0
+1,50,5,0,U,D,"After writing the letter 'D', start a new line and write the letter 'U'.",30654,322.pot,4,38.4781729080539,1480.560115599937,1,0,0
+1,50,5,0,U,D,"After writing the letter 'D', start a new line and write the letter 'U'.",30654,322.pot,5,50.96771667922481,1505.6882344885441,1,0,0
+1,50,5,0,U,D,"After writing the letter 'D', start a new line and write the letter 'U'.",30654,322.pot,6,67.74135896084036,1521.377155520176,1,0,0
+1,50,5,0,U,D,"After writing the letter 'D', start a new line and write the letter 'U'.",30654,322.pot,7,89.89054964577598,1516.6447720452024,1,0,0
+1,50,5,0,U,D,"After writing the letter 'D', start a new line and write the letter 'U'.",30654,322.pot,8,110.93420705374764,1499.7732477846257,1,0,0
+1,50,5,0,U,D,"After writing the letter 'D', start a new line and write the letter 'U'.",30654,322.pot,9,147.12641499287727,1454.8288970544845,1,0,0
+1,50,5,0,U,D,"After writing the letter 'D', start a new line and write the letter 'U'.",30654,322.pot,10,180.72972254514724,1372.4087887826004,1,0,0
+1,50,5,0,U,D,"After writing the letter 'D', start a new line and write the letter 'U'.",30654,322.pot,11,181.8015005820701,1334.4969331537618,1,0,0
+1,50,5,0,U,D,"After writing the letter 'D', start a new line and write the letter 'U'.",30654,322.pot,12,178.53975287621145,1340.0355850743347,1,0,0
+1,50,5,0,U,D,"After writing the letter 'D', start a new line and write the letter 'U'.",30654,322.pot,13,188.17319116707873,1338.7095688896568,0,1,0
+1,51,5,1,G,U,"After writing the letter 'U', write the letter 'G' next to it.",19846,1220.pot,0,364.1130152027833,1339.6582777354206,1,0,0
+1,51,5,1,G,U,"After writing the letter 'U', write the letter 'G' next to it.",19846,1220.pot,1,317.0067950442822,1370.4769580642794,1,0,0
+1,51,5,1,G,U,"After writing the letter 'U', write the letter 'G' next to it.",19846,1220.pot,2,277.22156465610794,1418.7194327000116,1,0,0
+1,51,5,1,G,U,"After writing the letter 'U', write the letter 'G' next to it.",19846,1220.pot,3,274.0867871562113,1437.3455837816346,1,0,0
+1,51,5,1,G,U,"After writing the letter 'U', write the letter 'G' next to it.",19846,1220.pot,4,274.7503587073527,1452.7961737272988,1,0,0
+1,51,5,1,G,U,"After writing the letter 'U', write the letter 'G' next to it.",19846,1220.pot,5,280.42850146372683,1463.1313428099177,1,0,0
+1,51,5,1,G,U,"After writing the letter 'U', write the letter 'G' next to it.",19846,1220.pot,6,312.04754129324806,1467.9328313133808,1,0,0
+1,51,5,1,G,U,"After writing the letter 'U', write the letter 'G' next to it.",19846,1220.pot,7,326.92935107286286,1465.7765949177742,1,0,0
+1,51,5,1,G,U,"After writing the letter 'U', write the letter 'G' next to it.",19846,1220.pot,8,337.7814356642631,1461.5726748885434,1,0,0
+1,51,5,1,G,U,"After writing the letter 'U', write the letter 'G' next to it.",19846,1220.pot,9,361.481164887443,1442.5492529129751,1,0,0
+1,51,5,1,G,U,"After writing the letter 'U', write the letter 'G' next to it.",19846,1220.pot,10,363.44235544994126,1425.7869729162744,0,1,0
+1,51,5,1,G,U,"After writing the letter 'U', write the letter 'G' next to it.",19846,1220.pot,11,314.6796838197015,1413.8149533468918,1,0,0
+1,51,5,1,G,U,"After writing the letter 'U', write the letter 'G' next to it.",19846,1220.pot,12,379.10337376101086,1400.9434569915106,1,0,0
+1,51,5,1,G,U,"After writing the letter 'U', write the letter 'G' next to it.",19846,1220.pot,13,352.54707337707885,1520.47769283797,1,0,0
+1,51,5,1,G,U,"After writing the letter 'U', write the letter 'G' next to it.",19846,1220.pot,14,347.14323642095894,1509.6349934607272,0,1,0
+1,52,5,2,T,G,"After writing the letter 'G', write the letter 'T' next to it.",13953,1131.pot,0,516.1688062596977,1345.6606350647614,1,0,0
+1,52,5,2,T,G,"After writing the letter 'G', write the letter 'T' next to it.",13953,1131.pot,1,540.295389031178,1344.07978436011,1,0,0
+1,52,5,2,T,G,"After writing the letter 'G', write the letter 'T' next to it.",13953,1131.pot,2,599.8870772754851,1331.5384098386216,1,0,0
+1,52,5,2,T,G,"After writing the letter 'G', write the letter 'T' next to it.",13953,1131.pot,3,580.3476542154655,1336.7899118656032,0,1,0
+1,52,5,2,T,G,"After writing the letter 'G', write the letter 'T' next to it.",13953,1131.pot,4,566.3888636016401,1343.0554047152789,1,0,0
+1,52,5,2,T,G,"After writing the letter 'G', write the letter 'T' next to it.",13953,1131.pot,5,534.425294164379,1506.1661364370352,1,0,0
+1,52,5,2,T,G,"After writing the letter 'G', write the letter 'T' next to it.",13953,1131.pot,6,529.7420121597304,1523.4468872798113,0,1,0
+1,53,5,3,D,T,"After writing the letter 'T', write the letter 'D' next to it.",12928,1118.pot,0,748.7044595006108,1354.059520502267,1,0,0
+1,53,5,3,D,T,"After writing the letter 'T', write the letter 'D' next to it.",12928,1118.pot,1,747.2745492334369,1365.4984443367703,1,0,0
+1,53,5,3,D,T,"After writing the letter 'T', write the letter 'D' next to it.",12928,1118.pot,2,738.6990940123607,1410.5242000603707,1,0,0
+1,53,5,3,D,T,"After writing the letter 'T', write the letter 'D' next to it.",12928,1118.pot,3,710.0468061677808,1490.0279223266957,1,0,0
+1,53,5,3,D,T,"After writing the letter 'T', write the letter 'D' next to it.",12928,1118.pot,4,699.5068317256089,1511.4815902999771,1,0,0
+1,53,5,3,D,T,"After writing the letter 'T', write the letter 'D' next to it.",12928,1118.pot,5,700.1310163999178,1511.837502726709,0,1,0
+1,53,5,3,D,T,"After writing the letter 'T', write the letter 'D' next to it.",12928,1118.pot,6,728.6545925645179,1333.6750014593076,1,0,0
+1,53,5,3,D,T,"After writing the letter 'T', write the letter 'D' next to it.",12928,1118.pot,7,783.5216688910292,1345.1747527652012,1,0,0
+1,53,5,3,D,T,"After writing the letter 'T', write the letter 'D' next to it.",12928,1118.pot,8,829.0248745134297,1370.2613951965966,1,0,0
+1,53,5,3,D,T,"After writing the letter 'T', write the letter 'D' next to it.",12928,1118.pot,9,851.9703011009276,1402.2769171833997,1,0,0
+1,53,5,3,D,T,"After writing the letter 'T', write the letter 'D' next to it.",12928,1118.pot,10,845.3443334300995,1424.7228982890717,1,0,0
+1,53,5,3,D,T,"After writing the letter 'T', write the letter 'D' next to it.",12928,1118.pot,11,834.6281654534425,1444.6025788188313,1,0,0
+1,53,5,3,D,T,"After writing the letter 'T', write the letter 'D' next to it.",12928,1118.pot,12,736.347121899895,1522.6003267572169,1,0,0
+1,53,5,3,D,T,"After writing the letter 'T', write the letter 'D' next to it.",12928,1118.pot,13,709.3807490673187,1531.6963009566255,1,0,0
+1,53,5,3,D,T,"After writing the letter 'T', write the letter 'D' next to it.",12928,1118.pot,14,689.1091403848521,1536.452384861731,1,0,0
+1,53,5,3,D,T,"After writing the letter 'T', write the letter 'D' next to it.",12928,1118.pot,15,681.7163705265149,1529.4945187834521,1,0,0
+1,53,5,3,D,T,"After writing the letter 'T', write the letter 'D' next to it.",12928,1118.pot,16,678.797153084905,1516.009657599742,0,1,0
+1,54,5,4,T,D,"After writing the letter 'D', write the letter 'T' next to it.",32381,350.pot,0,906.6959825761957,1331.75306798452,1,0,0
+1,54,5,4,T,D,"After writing the letter 'D', write the letter 'T' next to it.",32381,350.pot,1,966.1191319922618,1341.9024179947794,1,0,0
+1,54,5,4,T,D,"After writing the letter 'D', write the letter 'T' next to it.",32381,350.pot,2,1065.9877311660541,1343.3515588596217,1,0,0
+1,54,5,4,T,D,"After writing the letter 'D', write the letter 'T' next to it.",32381,350.pot,3,1057.4065791659343,1338.098692540228,1,0,0
+1,54,5,4,T,D,"After writing the letter 'D', write the letter 'T' next to it.",32381,350.pot,4,1037.5953633924332,1324.8593584433734,0,1,0
+1,54,5,4,T,D,"After writing the letter 'D', write the letter 'T' next to it.",32381,350.pot,5,1001.9308052378859,1341.2929583338437,1,0,0
+1,54,5,4,T,D,"After writing the letter 'D', write the letter 'T' next to it.",32381,350.pot,6,1001.7176028173762,1346.0077010028315,1,0,0
+1,54,5,4,T,D,"After writing the letter 'D', write the letter 'T' next to it.",32381,350.pot,7,1010.0087631920965,1528.364950133858,1,0,0
+1,54,5,4,T,D,"After writing the letter 'D', write the letter 'T' next to it.",32381,350.pot,8,1001.5933462106602,1504.102475290571,0,1,0
+1,55,5,5,A,T,"After writing the letter 'T', write the letter 'A' next to it.",21718,130.pot,0,1194.9885389879673,1352.5621324802976,1,0,0
+1,55,5,5,A,T,"After writing the letter 'T', write the letter 'A' next to it.",21718,130.pot,1,1204.5919881862865,1352.4796346965825,1,0,0
+1,55,5,5,A,T,"After writing the letter 'T', write the letter 'A' next to it.",21718,130.pot,2,1209.565526770648,1360.8516737963294,1,0,0
+1,55,5,5,A,T,"After writing the letter 'T', write the letter 'A' next to it.",21718,130.pot,3,1204.8190267737034,1409.0452592658246,1,0,0
+1,55,5,5,A,T,"After writing the letter 'T', write the letter 'A' next to it.",21718,130.pot,4,1192.5202153606988,1444.6436845675764,1,0,0
+1,55,5,5,A,T,"After writing the letter 'T', write the letter 'A' next to it.",21718,130.pot,5,1160.729881972346,1517.8265998066227,1,0,0
+1,55,5,5,A,T,"After writing the letter 'T', write the letter 'A' next to it.",21718,130.pot,6,1158.9050537944365,1507.8144192586956,1,0,0
+1,55,5,5,A,T,"After writing the letter 'T', write the letter 'A' next to it.",21718,130.pot,7,1163.61352516141,1459.90248461968,0,1,0
+1,55,5,5,A,T,"After writing the letter 'T', write the letter 'A' next to it.",21718,130.pot,8,1219.3474741949863,1334.9952056409684,1,0,0
+1,55,5,5,A,T,"After writing the letter 'T', write the letter 'A' next to it.",21718,130.pot,9,1231.9239025368397,1339.7298751283083,1,0,0
+1,55,5,5,A,T,"After writing the letter 'T', write the letter 'A' next to it.",21718,130.pot,10,1239.157101955475,1358.7333095490785,1,0,0
+1,55,5,5,A,T,"After writing the letter 'T', write the letter 'A' next to it.",21718,130.pot,11,1254.3865807350323,1383.6902530113261,1,0,0
+1,55,5,5,A,T,"After writing the letter 'T', write the letter 'A' next to it.",21718,130.pot,12,1278.6792893622458,1465.2008138736512,1,0,0
+1,55,5,5,A,T,"After writing the letter 'T', write the letter 'A' next to it.",21718,130.pot,13,1281.1249180729437,1506.2040960827896,1,0,0
+1,55,5,5,A,T,"After writing the letter 'T', write the letter 'A' next to it.",21718,130.pot,14,1244.986465292896,1469.00876177371,0,1,0
+1,55,5,5,A,T,"After writing the letter 'T', write the letter 'A' next to it.",21718,130.pot,15,1179.734148440453,1452.511741764642,1,0,0
+1,55,5,5,A,T,"After writing the letter 'T', write the letter 'A' next to it.",21718,130.pot,16,1246.4166345636454,1446.6844255740016,1,0,0
+1,55,5,5,A,T,"After writing the letter 'T', write the letter 'A' next to it.",21718,130.pot,17,1267.9349653502516,1435.4124780939069,0,1,0
+1,56,5,6,A,A,"After writing the letter 'A', write the letter 'A' next to it.",20679,1232.pot,0,1428.9807649249776,1337.8578251156414,1,0,0
+1,56,5,6,A,A,"After writing the letter 'A', write the letter 'A' next to it.",20679,1232.pot,1,1420.5942235296848,1336.5395146305923,1,0,0
+1,56,5,6,A,A,"After writing the letter 'A', write the letter 'A' next to it.",20679,1232.pot,2,1372.3547310272268,1503.5533365014533,1,0,0
+1,56,5,6,A,A,"After writing the letter 'A', write the letter 'A' next to it.",20679,1232.pot,3,1371.6179149567724,1494.2678637465478,1,0,0
+1,56,5,6,A,A,"After writing the letter 'A', write the letter 'A' next to it.",20679,1232.pot,4,1379.1491670650526,1470.3612748517912,0,1,0
+1,56,5,6,A,A,"After writing the letter 'A', write the letter 'A' next to it.",20679,1232.pot,5,1416.054442242576,1356.8909728898595,1,0,0
+1,56,5,6,A,A,"After writing the letter 'A', write the letter 'A' next to it.",20679,1232.pot,6,1419.9787137773285,1348.9709650744044,1,0,0
+1,56,5,6,A,A,"After writing the letter 'A', write the letter 'A' next to it.",20679,1232.pot,7,1420.8307585401565,1350.2274197262764,1,0,0
+1,56,5,6,A,A,"After writing the letter 'A', write the letter 'A' next to it.",20679,1232.pot,8,1438.8660699464613,1368.577779899338,1,0,0
+1,56,5,6,A,A,"After writing the letter 'A', write the letter 'A' next to it.",20679,1232.pot,9,1458.1860323172791,1404.3862881356224,1,0,0
+1,56,5,6,A,A,"After writing the letter 'A', write the letter 'A' next to it.",20679,1232.pot,10,1504.32485728783,1518.1942728511026,1,0,0
+1,56,5,6,A,A,"After writing the letter 'A', write the letter 'A' next to it.",20679,1232.pot,11,1475.2627837137907,1477.0181819798954,0,1,0
+1,56,5,6,A,A,"After writing the letter 'A', write the letter 'A' next to it.",20679,1232.pot,12,1398.8563632887017,1445.9578667217897,1,0,0
+1,56,5,6,A,A,"After writing the letter 'A', write the letter 'A' next to it.",20679,1232.pot,13,1467.2873364858276,1410.2813055699403,1,0,0
+1,56,5,6,A,A,"After writing the letter 'A', write the letter 'A' next to it.",20679,1232.pot,14,1445.6682417031568,1402.8503256502886,0,1,0
+1,57,5,7,D,A,"After writing the letter 'A', write the letter 'D' next to it.",981,016.pot,0,1598.1208773174371,1360.18215298718,1,0,0
+1,57,5,7,D,A,"After writing the letter 'A', write the letter 'D' next to it.",981,016.pot,1,1603.4346977087807,1356.806129727767,1,0,0
+1,57,5,7,D,A,"After writing the letter 'A', write the letter 'D' next to it.",981,016.pot,2,1608.113488592963,1369.7175210728028,1,0,0
+1,57,5,7,D,A,"After writing the letter 'A', write the letter 'D' next to it.",981,016.pot,3,1600.1270715933495,1426.3889750428762,1,0,0
+1,57,5,7,D,A,"After writing the letter 'A', write the letter 'D' next to it.",981,016.pot,4,1576.644535077871,1500.8316425702,1,0,0
+1,57,5,7,D,A,"After writing the letter 'A', write the letter 'D' next to it.",981,016.pot,5,1572.5707242618205,1501.8499318829931,1,0,0
+1,57,5,7,D,A,"After writing the letter 'A', write the letter 'D' next to it.",981,016.pot,6,1574.7063352919508,1464.85281386031,0,1,0
+1,57,5,7,D,A,"After writing the letter 'A', write the letter 'D' next to it.",981,016.pot,7,1611.0382846710627,1340.755763579298,1,0,0
+1,57,5,7,D,A,"After writing the letter 'A', write the letter 'D' next to it.",981,016.pot,8,1679.7162048382118,1346.0977116778806,1,0,0
+1,57,5,7,D,A,"After writing the letter 'A', write the letter 'D' next to it.",981,016.pot,9,1706.6390153504944,1370.04003898832,1,0,0
+1,57,5,7,D,A,"After writing the letter 'A', write the letter 'D' next to it.",981,016.pot,10,1722.0319437487046,1395.4044581544802,1,0,0
+1,57,5,7,D,A,"After writing the letter 'A', write the letter 'D' next to it.",981,016.pot,11,1718.3161485608402,1435.748845779389,1,0,0
+1,57,5,7,D,A,"After writing the letter 'A', write the letter 'D' next to it.",981,016.pot,12,1690.3987781406545,1470.211669056583,1,0,0
+1,57,5,7,D,A,"After writing the letter 'A', write the letter 'D' next to it.",981,016.pot,13,1656.7827399044486,1501.8806962736398,1,0,0
+1,57,5,7,D,A,"After writing the letter 'A', write the letter 'D' next to it.",981,016.pot,14,1624.1842172407723,1516.1597566023622,1,0,0
+1,57,5,7,D,A,"After writing the letter 'A', write the letter 'D' next to it.",981,016.pot,15,1589.4014817016732,1509.352350548807,1,0,0
+1,57,5,7,D,A,"After writing the letter 'A', write the letter 'D' next to it.",981,016.pot,16,1584.9407639905612,1492.7646086755065,1,0,0
+1,57,5,7,D,A,"After writing the letter 'A', write the letter 'D' next to it.",981,016.pot,17,1594.3486931808352,1458.3575588633482,0,1,0
+1,58,5,8,I,D,"After writing the letter 'D', write the letter 'I' next to it.",6930,1025.pot,0,1848.4762434108575,1375.8143975459104,1,0,0
+1,58,5,8,I,D,"After writing the letter 'D', write the letter 'I' next to it.",6930,1025.pot,1,1839.467724182305,1376.4874969049824,1,0,0
+1,58,5,8,I,D,"After writing the letter 'D', write the letter 'I' next to it.",6930,1025.pot,2,1915.9471028227106,1363.1557931550362,1,0,0
+1,58,5,8,I,D,"After writing the letter 'D', write the letter 'I' next to it.",6930,1025.pot,3,1938.0015575032978,1347.6053886643117,1,0,0
+1,58,5,8,I,D,"After writing the letter 'D', write the letter 'I' next to it.",6930,1025.pot,4,1913.120418082115,1358.7763426115457,0,1,0
+1,58,5,8,I,D,"After writing the letter 'D', write the letter 'I' next to it.",6930,1025.pot,5,1899.383096952524,1364.9611623355754,1,0,0
+1,58,5,8,I,D,"After writing the letter 'D', write the letter 'I' next to it.",6930,1025.pot,6,1892.0951990514468,1366.5101214838521,1,0,0
+1,58,5,8,I,D,"After writing the letter 'D', write the letter 'I' next to it.",6930,1025.pot,7,1895.31234325333,1364.1517720387762,1,0,0
+1,58,5,8,I,D,"After writing the letter 'D', write the letter 'I' next to it.",6930,1025.pot,8,1879.7917282645303,1488.2162294342604,1,0,0
+1,58,5,8,I,D,"After writing the letter 'D', write the letter 'I' next to it.",6930,1025.pot,9,1875.3546858777568,1492.8469666881992,1,0,0
+1,58,5,8,I,D,"After writing the letter 'D', write the letter 'I' next to it.",6930,1025.pot,10,1859.5974277800622,1499.0683313668578,1,0,0
+1,58,5,8,I,D,"After writing the letter 'D', write the letter 'I' next to it.",6930,1025.pot,11,1836.7834066899845,1512.1377684859262,0,1,0
+1,58,5,8,I,D,"After writing the letter 'D', write the letter 'I' next to it.",6930,1025.pot,12,1794.8467049891904,1517.9428704696827,1,0,0
+1,58,5,8,I,D,"After writing the letter 'D', write the letter 'I' next to it.",6930,1025.pot,13,1888.7377094435892,1504.1069576327757,1,0,0
+1,58,5,8,I,D,"After writing the letter 'D', write the letter 'I' next to it.",6930,1025.pot,14,1953.81745443488,1501.1831061076286,1,0,0
+1,58,5,8,I,D,"After writing the letter 'D', write the letter 'I' next to it.",6930,1025.pot,15,1939.4327274442417,1493.7462320463615,0,1,0
+1,59,5,9,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,0,2098.525688606803,1376.1537399180593,1,0,0
+1,59,5,9,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,1,2099.544508445812,1370.5487805205723,1,0,0
+1,59,5,9,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,2,2094.2766856638946,1368.3742257210092,1,0,0
+1,59,5,9,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,3,2085.2046386418956,1357.3075362734066,1,0,0
+1,59,5,9,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,4,2061.8342423463637,1360.329245014327,1,0,0
+1,59,5,9,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,5,2024.5049311758137,1394.3332071664786,1,0,0
+1,59,5,9,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,6,2007.7630520527473,1421.8825425084688,1,0,0
+1,59,5,9,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,7,2002.5722864683014,1452.0380818857966,1,0,0
+1,59,5,9,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,8,2004.670859920101,1475.0806641932304,1,0,0
+1,59,5,9,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,9,2014.2357791265713,1490.6009014872955,1,0,0
+1,59,5,9,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,10,2028.73764612941,1496.519155345569,1,0,0
+1,59,5,9,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,11,2075.971318068886,1489.5894264832698,1,0,0
+1,59,5,9,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,12,2136.734667330676,1460.2247086339864,1,0,0
+1,59,5,9,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,13,2160.4852375146966,1434.1857653414459,1,0,0
+1,59,5,9,C,I,"After writing the letter 'I', write the letter 'C' next to it.",5568,1007.pot,14,2169.830472442128,1402.96539610381,0,1,0
+1,60,6,0,O,C,"After writing the letter 'C', start a new line and write the letter 'O'.",40817,583.pot,0,108.70210903002503,1614.3690845710867,1,0,0
+1,60,6,0,O,C,"After writing the letter 'C', start a new line and write the letter 'O'.",40817,583.pot,1,109.67756494075071,1605.319550811742,1,0,0
+1,60,6,0,O,C,"After writing the letter 'C', start a new line and write the letter 'O'.",40817,583.pot,2,101.74769879794036,1597.7464782227703,1,0,0
+1,60,6,0,O,C,"After writing the letter 'C', start a new line and write the letter 'O'.",40817,583.pot,3,80.61580566830152,1626.5694572833327,1,0,0
+1,60,6,0,O,C,"After writing the letter 'C', start a new line and write the letter 'O'.",40817,583.pot,4,56.35801977659595,1725.9964876663587,1,0,0
+1,60,6,0,O,C,"After writing the letter 'C', start a new line and write the letter 'O'.",40817,583.pot,5,54.15988908974381,1764.9032355690301,1,0,0
+1,60,6,0,O,C,"After writing the letter 'C', start a new line and write the letter 'O'.",40817,583.pot,6,63.31420503914375,1779.1600446307295,1,0,0
+1,60,6,0,O,C,"After writing the letter 'C', start a new line and write the letter 'O'.",40817,583.pot,7,81.87021189605953,1786.9525057830708,1,0,0
+1,60,6,0,O,C,"After writing the letter 'C', start a new line and write the letter 'O'.",40817,583.pot,8,112.37838775792065,1783.237385902032,1,0,0
+1,60,6,0,O,C,"After writing the letter 'C', start a new line and write the letter 'O'.",40817,583.pot,9,136.6481791416541,1764.7961962223221,1,0,0
+1,60,6,0,O,C,"After writing the letter 'C', start a new line and write the letter 'O'.",40817,583.pot,10,159.09783411821869,1732.0380318714695,1,0,0
+1,60,6,0,O,C,"After writing the letter 'C', start a new line and write the letter 'O'.",40817,583.pot,11,176.02159256950586,1675.2325411080114,1,0,0
+1,60,6,0,O,C,"After writing the letter 'C', start a new line and write the letter 'O'.",40817,583.pot,12,174.2723172957527,1649.0951684682668,1,0,0
+1,60,6,0,O,C,"After writing the letter 'C', start a new line and write the letter 'O'.",40817,583.pot,13,146.75057883552688,1603.4912597372809,1,0,0
+1,60,6,0,O,C,"After writing the letter 'C', start a new line and write the letter 'O'.",40817,583.pot,14,132.96293264242178,1593.4207411824739,1,0,0
+1,60,6,0,O,C,"After writing the letter 'C', start a new line and write the letter 'O'.",40817,583.pot,15,118.24686462562758,1591.5438638618778,1,0,0
+1,60,6,0,O,C,"After writing the letter 'C', start a new line and write the letter 'O'.",40817,583.pot,16,97.24226017010808,1590.288141798805,0,1,0
+1,61,6,1,U,O,"After writing the letter 'O', write the letter 'U' next to it.",31385,336.pot,0,292.5551517311471,1655.891594932619,1,0,0
+1,61,6,1,U,O,"After writing the letter 'O', write the letter 'U' next to it.",31385,336.pot,1,291.93807730930644,1652.835408105102,1,0,0
+1,61,6,1,U,O,"After writing the letter 'O', write the letter 'U' next to it.",31385,336.pot,2,280.9056398211353,1670.3871108841813,1,0,0
+1,61,6,1,U,O,"After writing the letter 'O', write the letter 'U' next to it.",31385,336.pot,3,269.53123895017535,1734.494105497926,1,0,0
+1,61,6,1,U,O,"After writing the letter 'O', write the letter 'U' next to it.",31385,336.pot,4,268.89013684059665,1759.9060454544833,1,0,0
+1,61,6,1,U,O,"After writing the letter 'O', write the letter 'U' next to it.",31385,336.pot,5,274.6970812720644,1771.5094022531146,1,0,0
+1,61,6,1,U,O,"After writing the letter 'O', write the letter 'U' next to it.",31385,336.pot,6,285.09284446874085,1777.1884756839315,1,0,0
+1,61,6,1,U,O,"After writing the letter 'O', write the letter 'U' next to it.",31385,336.pot,7,301.9477406916293,1780.0436665059096,1,0,0
+1,61,6,1,U,O,"After writing the letter 'O', write the letter 'U' next to it.",31385,336.pot,8,336.52940320487704,1756.9046859044392,1,0,0
+1,61,6,1,U,O,"After writing the letter 'O', write the letter 'U' next to it.",31385,336.pot,9,366.51983315288845,1724.1655676847788,1,0,0
+1,61,6,1,U,O,"After writing the letter 'O', write the letter 'U' next to it.",31385,336.pot,10,377.464907666763,1692.2613495949613,1,0,0
+1,61,6,1,U,O,"After writing the letter 'O', write the letter 'U' next to it.",31385,336.pot,11,381.7887499827724,1632.1499743516065,1,0,0
+1,61,6,1,U,O,"After writing the letter 'O', write the letter 'U' next to it.",31385,336.pot,12,374.7617338794629,1604.979144309624,1,0,0
+1,61,6,1,U,O,"After writing the letter 'O', write the letter 'U' next to it.",31385,336.pot,13,375.8997568839551,1609.900873553254,1,0,0
+1,61,6,1,U,O,"After writing the letter 'O', write the letter 'U' next to it.",31385,336.pot,14,381.11241224625263,1615.6896949772688,0,1,0
+1,62,6,2,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23859,180.pot,0,566.4772929775436,1598.1502526079655,1,0,0
+1,62,6,2,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23859,180.pot,1,562.8488328376102,1595.952984693091,1,0,0
+1,62,6,2,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23859,180.pot,2,475.3958486660781,1747.5814479125775,1,0,0
+1,62,6,2,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23859,180.pot,3,471.2718797000617,1745.5746882349683,1,0,0
+1,62,6,2,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23859,180.pot,4,482.96324860006814,1714.9702648463272,0,1,0
+1,62,6,2,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23859,180.pot,5,560.6124956022725,1607.9050403923243,1,0,0
+1,62,6,2,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23859,180.pot,6,560.906902159418,1600.7472976079673,1,0,0
+1,62,6,2,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23859,180.pot,7,567.0839454176845,1601.5783517422965,1,0,0
+1,62,6,2,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23859,180.pot,8,576.2700598037845,1650.5072672051917,1,0,0
+1,62,6,2,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23859,180.pot,9,579.8312362071691,1766.4705975221648,1,0,0
+1,62,6,2,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23859,180.pot,10,577.9923878444138,1782.5175933360695,1,0,0
+1,62,6,2,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23859,180.pot,11,569.5113156260092,1788.9691511438766,1,0,0
+1,62,6,2,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23859,180.pot,12,554.3538034086071,1777.616519699763,0,1,0
+1,62,6,2,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23859,180.pot,13,466.0846464731942,1686.6677369994318,1,0,0
+1,62,6,2,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23859,180.pot,14,462.4191958126128,1680.4301707772495,1,0,0
+1,62,6,2,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23859,180.pot,15,467.2244266975316,1678.9258335645327,1,0,0
+1,62,6,2,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23859,180.pot,16,514.6843131194981,1674.2370584363189,1,0,0
+1,62,6,2,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23859,180.pot,17,597.7919675159698,1680.885714340425,1,0,0
+1,62,6,2,A,U,"After writing the letter 'U', write the letter 'A' next to it.",23859,180.pot,18,632.6640825418774,1683.5162174725842,0,1,0
+1,63,6,3,C,A,"After writing the letter 'A', write the letter 'C' next to it.",9247,1063.pot,0,806.8237871624402,1618.7720733970118,1,0,0
+1,63,6,3,C,A,"After writing the letter 'A', write the letter 'C' next to it.",9247,1063.pot,1,808.2860806629469,1608.9909791685022,1,0,0
+1,63,6,3,C,A,"After writing the letter 'A', write the letter 'C' next to it.",9247,1063.pot,2,801.510959964724,1603.6958767196415,1,0,0
+1,63,6,3,C,A,"After writing the letter 'A', write the letter 'C' next to it.",9247,1063.pot,3,794.5293282149646,1598.3157296157144,1,0,0
+1,63,6,3,C,A,"After writing the letter 'A', write the letter 'C' next to it.",9247,1063.pot,4,777.7186415326797,1604.4288501468372,1,0,0
+1,63,6,3,C,A,"After writing the letter 'A', write the letter 'C' next to it.",9247,1063.pot,5,735.9953426344744,1648.9410755522938,1,0,0
+1,63,6,3,C,A,"After writing the letter 'A', write the letter 'C' next to it.",9247,1063.pot,6,726.6202456851358,1679.9163762649482,1,0,0
+1,63,6,3,C,A,"After writing the letter 'A', write the letter 'C' next to it.",9247,1063.pot,7,719.7487445986235,1713.6610975993829,1,0,0
+1,63,6,3,C,A,"After writing the letter 'A', write the letter 'C' next to it.",9247,1063.pot,8,722.7374675840246,1751.3064839236147,1,0,0
+1,63,6,3,C,A,"After writing the letter 'A', write the letter 'C' next to it.",9247,1063.pot,9,729.5001020028689,1773.4645219462122,1,0,0
+1,63,6,3,C,A,"After writing the letter 'A', write the letter 'C' next to it.",9247,1063.pot,10,745.6680668675614,1778.3622694125497,1,0,0
+1,63,6,3,C,A,"After writing the letter 'A', write the letter 'C' next to it.",9247,1063.pot,11,764.0719620785962,1773.2201013212577,1,0,0
+1,63,6,3,C,A,"After writing the letter 'A', write the letter 'C' next to it.",9247,1063.pot,12,820.5351816518341,1726.5824481563304,1,0,0
+1,63,6,3,C,A,"After writing the letter 'A', write the letter 'C' next to it.",9247,1063.pot,13,821.0454323322012,1727.6191714361303,1,0,0
+1,63,6,3,C,A,"After writing the letter 'A', write the letter 'C' next to it.",9247,1063.pot,14,816.7498616680216,1728.3047042654007,0,1,0
+1,64,6,4,T,C,"After writing the letter 'C', write the letter 'T' next to it.",24233,186.pot,0,920.9608001624283,1626.7647489000456,1,0,0
+1,64,6,4,T,C,"After writing the letter 'C', write the letter 'T' next to it.",24233,186.pot,1,923.4915131460855,1622.3349766035744,1,0,0
+1,64,6,4,T,C,"After writing the letter 'C', write the letter 'T' next to it.",24233,186.pot,2,937.3033387154244,1617.4472204819635,1,0,0
+1,64,6,4,T,C,"After writing the letter 'C', write the letter 'T' next to it.",24233,186.pot,3,998.3010432540341,1607.172861365356,1,0,0
+1,64,6,4,T,C,"After writing the letter 'C', write the letter 'T' next to it.",24233,186.pot,4,1047.0992604197634,1589.911354923523,1,0,0
+1,64,6,4,T,C,"After writing the letter 'C', write the letter 'T' next to it.",24233,186.pot,5,1050.3179242174358,1592.4077632560466,1,0,0
+1,64,6,4,T,C,"After writing the letter 'C', write the letter 'T' next to it.",24233,186.pot,6,1042.5839959594152,1594.6839340122056,0,1,0
+1,64,6,4,T,C,"After writing the letter 'C', write the letter 'T' next to it.",24233,186.pot,7,1005.262976821101,1605.9871296670835,1,0,0
+1,64,6,4,T,C,"After writing the letter 'C', write the letter 'T' next to it.",24233,186.pot,8,998.1183974037574,1710.8114596305902,1,0,0
+1,64,6,4,T,C,"After writing the letter 'C', write the letter 'T' next to it.",24233,186.pot,9,987.1365840028382,1784.7711778644077,1,0,0
+1,64,6,4,T,C,"After writing the letter 'C', write the letter 'T' next to it.",24233,186.pot,10,972.0513168260709,1785.4450147095877,0,1,0
+1,65,6,5,C,T,"After writing the letter 'T', write the letter 'C' next to it.",48454,706.pot,0,1248.5443381649225,1608.2180780927788,1,0,0
+1,65,6,5,C,T,"After writing the letter 'T', write the letter 'C' next to it.",48454,706.pot,1,1234.6402563494526,1601.899191433428,1,0,0
+1,65,6,5,C,T,"After writing the letter 'T', write the letter 'C' next to it.",48454,706.pot,2,1206.4719659064679,1585.667538530031,1,0,0
+1,65,6,5,C,T,"After writing the letter 'T', write the letter 'C' next to it.",48454,706.pot,3,1168.9131838491217,1621.4065622504218,1,0,0
+1,65,6,5,C,T,"After writing the letter 'T', write the letter 'C' next to it.",48454,706.pot,4,1149.4466964315866,1717.673655472975,1,0,0
+1,65,6,5,C,T,"After writing the letter 'T', write the letter 'C' next to it.",48454,706.pot,5,1151.0122425158102,1757.0714463068673,1,0,0
+1,65,6,5,C,T,"After writing the letter 'T', write the letter 'C' next to it.",48454,706.pot,6,1164.9208227565625,1778.9941758580735,1,0,0
+1,65,6,5,C,T,"After writing the letter 'T', write the letter 'C' next to it.",48454,706.pot,7,1188.3636215319652,1787.349515065764,1,0,0
+1,65,6,5,C,T,"After writing the letter 'T', write the letter 'C' next to it.",48454,706.pot,8,1216.1967677119999,1777.1648815266678,1,0,0
+1,65,6,5,C,T,"After writing the letter 'T', write the letter 'C' next to it.",48454,706.pot,9,1266.0753005701986,1732.3271751726775,0,1,0
+1,66,6,6,E,C,"After writing the letter 'C', write the letter 'E' next to it.",22866,163.pot,0,1351.3475477251181,1596.9553950621528,1,0,0
+1,66,6,6,E,C,"After writing the letter 'C', write the letter 'E' next to it.",22866,163.pot,1,1349.1963572953412,1598.863157150233,1,0,0
+1,66,6,6,E,C,"After writing the letter 'C', write the letter 'E' next to it.",22866,163.pot,2,1371.3010790748096,1602.7056172905877,1,0,0
+1,66,6,6,E,C,"After writing the letter 'C', write the letter 'E' next to it.",22866,163.pot,3,1477.0167897934134,1596.3778031142658,1,0,0
+1,66,6,6,E,C,"After writing the letter 'C', write the letter 'E' next to it.",22866,163.pot,4,1465.3086378311332,1598.6578695180337,1,0,0
+1,66,6,6,E,C,"After writing the letter 'C', write the letter 'E' next to it.",22866,163.pot,5,1442.7782866801085,1611.055272943803,0,1,0
+1,66,6,6,E,C,"After writing the letter 'C', write the letter 'E' next to it.",22866,163.pot,6,1344.9181581304024,1689.6728831342903,1,0,0
+1,66,6,6,E,C,"After writing the letter 'C', write the letter 'E' next to it.",22866,163.pot,7,1374.051430059707,1692.1229460938623,1,0,0
+1,66,6,6,E,C,"After writing the letter 'C', write the letter 'E' next to it.",22866,163.pot,8,1472.015312094736,1665.9129450599798,1,0,0
+1,66,6,6,E,C,"After writing the letter 'C', write the letter 'E' next to it.",22866,163.pot,9,1432.3481275274187,1656.5025813503494,0,1,0
+1,66,6,6,E,C,"After writing the letter 'C', write the letter 'E' next to it.",22866,163.pot,10,1364.7552504371652,1643.959849616874,1,0,0
+1,66,6,6,E,C,"After writing the letter 'C', write the letter 'E' next to it.",22866,163.pot,11,1364.0211318239215,1656.088094567167,1,0,0
+1,66,6,6,E,C,"After writing the letter 'C', write the letter 'E' next to it.",22866,163.pot,12,1367.1244519397305,1698.5015587333276,1,0,0
+1,66,6,6,E,C,"After writing the letter 'C', write the letter 'E' next to it.",22866,163.pot,13,1359.6539151314093,1722.689852361867,1,0,0
+1,66,6,6,E,C,"After writing the letter 'C', write the letter 'E' next to it.",22866,163.pot,14,1357.4978952383804,1782.6285590469197,1,0,0
+1,66,6,6,E,C,"After writing the letter 'C', write the letter 'E' next to it.",22866,163.pot,15,1515.841253107621,1783.7656010679273,1,0,0
+1,66,6,6,E,C,"After writing the letter 'C', write the letter 'E' next to it.",22866,163.pot,16,1506.0319355013598,1753.3840101683036,0,1,0
+1,67,6,7,C,E,"After writing the letter 'E', write the letter 'C' next to it.",5568,1007.pot,0,1654.56663759522,1635.7497321046403,1,0,0
+1,67,6,7,C,E,"After writing the letter 'E', write the letter 'C' next to it.",5568,1007.pot,1,1657.0815369684158,1631.5185893646908,1,0,0
+1,67,6,7,C,E,"After writing the letter 'E', write the letter 'C' next to it.",5568,1007.pot,2,1650.9626694115514,1625.8674560991767,1,0,0
+1,67,6,7,C,E,"After writing the letter 'E', write the letter 'C' next to it.",5568,1007.pot,3,1641.2801132679356,1616.0326093492865,1,0,0
+1,67,6,7,C,E,"After writing the letter 'E', write the letter 'C' next to it.",5568,1007.pot,4,1621.101942308587,1619.2056354132278,1,0,0
+1,67,6,7,C,E,"After writing the letter 'E', write the letter 'C' next to it.",5568,1007.pot,5,1584.8330555415102,1652.1488440306277,1,0,0
+1,67,6,7,C,E,"After writing the letter 'E', write the letter 'C' next to it.",5568,1007.pot,6,1570.0203450233187,1681.060340116354,1,0,0
+1,67,6,7,C,E,"After writing the letter 'E', write the letter 'C' next to it.",5568,1007.pot,7,1565.823905172696,1712.0602090586497,1,0,0
+1,67,6,7,C,E,"After writing the letter 'E', write the letter 'C' next to it.",5568,1007.pot,8,1569.3610689271575,1732.1892063979303,1,0,0
+1,67,6,7,C,E,"After writing the letter 'E', write the letter 'C' next to it.",5568,1007.pot,9,1576.333401126427,1747.405513366752,1,0,0
+1,67,6,7,C,E,"After writing the letter 'E', write the letter 'C' next to it.",5568,1007.pot,10,1596.5784345272955,1754.339721061928,1,0,0
+1,67,6,7,C,E,"After writing the letter 'E', write the letter 'C' next to it.",5568,1007.pot,11,1641.6264269610842,1749.6773752549013,1,0,0
+1,67,6,7,C,E,"After writing the letter 'E', write the letter 'C' next to it.",5568,1007.pot,12,1702.5672433453276,1724.5602292598853,1,0,0
+1,67,6,7,C,E,"After writing the letter 'E', write the letter 'C' next to it.",5568,1007.pot,13,1723.1819192230869,1700.4257285698397,1,0,0
+1,67,6,7,C,E,"After writing the letter 'E', write the letter 'C' next to it.",5568,1007.pot,14,1731.7497772265228,1668.8964822483993,0,1,0
+1,68,6,8,A,C,"After writing the letter 'C', write the letter 'A' next to it.",21718,130.pot,0,1868.7445608325172,1619.9544394495765,1,0,0
+1,68,6,8,A,C,"After writing the letter 'C', write the letter 'A' next to it.",21718,130.pot,1,1876.8931465819817,1617.9713174415665,1,0,0
+1,68,6,8,A,C,"After writing the letter 'C', write the letter 'A' next to it.",21718,130.pot,2,1882.695324653173,1625.711818849731,1,0,0
+1,68,6,8,A,C,"After writing the letter 'C', write the letter 'A' next to it.",21718,130.pot,3,1867.1698448997681,1673.6304889230933,1,0,0
+1,68,6,8,A,C,"After writing the letter 'C', write the letter 'A' next to it.",21718,130.pot,4,1851.2590905942902,1707.5938569557266,1,0,0
+1,68,6,8,A,C,"After writing the letter 'C', write the letter 'A' next to it.",21718,130.pot,5,1808.2497837426145,1782.194228681334,1,0,0
+1,68,6,8,A,C,"After writing the letter 'C', write the letter 'A' next to it.",21718,130.pot,6,1806.2971419021826,1770.431151028613,1,0,0
+1,68,6,8,A,C,"After writing the letter 'C', write the letter 'A' next to it.",21718,130.pot,7,1818.383083413558,1723.2088644908142,0,1,0
+1,68,6,8,A,C,"After writing the letter 'C', write the letter 'A' next to it.",21718,130.pot,8,1892.734356070438,1601.0505479866188,1,0,0
+1,68,6,8,A,C,"After writing the letter 'C', write the letter 'A' next to it.",21718,130.pot,9,1902.514790658011,1609.4969636955232,1,0,0
+1,68,6,8,A,C,"After writing the letter 'C', write the letter 'A' next to it.",21718,130.pot,10,1909.9482303600753,1624.4520946198909,1,0,0
+1,68,6,8,A,C,"After writing the letter 'C', write the letter 'A' next to it.",21718,130.pot,11,1919.7688096645097,1656.1028917807955,1,0,0
+1,68,6,8,A,C,"After writing the letter 'C', write the letter 'A' next to it.",21718,130.pot,12,1932.1538335400282,1741.9999997033278,1,0,0
+1,68,6,8,A,C,"After writing the letter 'C', write the letter 'A' next to it.",21718,130.pot,13,1929.729199765413,1780.229242765593,1,0,0
+1,68,6,8,A,C,"After writing the letter 'C', write the letter 'A' next to it.",21718,130.pot,14,1898.0579852812818,1738.281895930756,0,1,0
+1,68,6,8,A,C,"After writing the letter 'C', write the letter 'A' next to it.",21718,130.pot,15,1837.3131156129227,1717.2493191593803,1,0,0
+1,68,6,8,A,C,"After writing the letter 'C', write the letter 'A' next to it.",21718,130.pot,16,1904.918123763339,1716.961907862663,1,0,0
+1,68,6,8,A,C,"After writing the letter 'C', write the letter 'A' next to it.",21718,130.pot,17,1927.9225566643545,1708.1852428534385,0,1,0
+1,69,6,9,D,A,"After writing the letter 'A', write the letter 'D' next to it.",1152,023.pot,0,2037.2945242487249,1620.1682032292767,1,0,0
+1,69,6,9,D,A,"After writing the letter 'A', write the letter 'D' next to it.",1152,023.pot,1,2042.0749761925024,1617.2348806990137,1,0,0
+1,69,6,9,D,A,"After writing the letter 'A', write the letter 'D' next to it.",1152,023.pot,2,2049.5841579533435,1630.8864694329213,1,0,0
+1,69,6,9,D,A,"After writing the letter 'A', write the letter 'D' next to it.",1152,023.pot,3,2057.8853169941376,1689.8418353016639,1,0,0
+1,69,6,9,D,A,"After writing the letter 'A', write the letter 'D' next to it.",1152,023.pot,4,2055.427566669531,1725.1552197533792,1,0,0
+1,69,6,9,D,A,"After writing the letter 'A', write the letter 'D' next to it.",1152,023.pot,5,2042.574240210785,1771.0581332646043,1,0,0
+1,69,6,9,D,A,"After writing the letter 'A', write the letter 'D' next to it.",1152,023.pot,6,2032.7540941615807,1772.8797827214025,0,1,0
+1,69,6,9,D,A,"After writing the letter 'A', write the letter 'D' next to it.",1152,023.pot,7,2063.6530826017065,1603.359075408983,1,0,0
+1,69,6,9,D,A,"After writing the letter 'A', write the letter 'D' next to it.",1152,023.pot,8,2073.03289105073,1604.5830181900294,1,0,0
+1,69,6,9,D,A,"After writing the letter 'A', write the letter 'D' next to it.",1152,023.pot,9,2099.8604908971843,1614.1254220436683,1,0,0
+1,69,6,9,D,A,"After writing the letter 'A', write the letter 'D' next to it.",1152,023.pot,10,2136.152134391249,1640.2580800747774,1,0,0
+1,69,6,9,D,A,"After writing the letter 'A', write the letter 'D' next to it.",1152,023.pot,11,2141.5765336407603,1652.8360526613935,1,0,0
+1,69,6,9,D,A,"After writing the letter 'A', write the letter 'D' next to it.",1152,023.pot,12,2140.3628835630298,1677.6173933308949,1,0,0
+1,69,6,9,D,A,"After writing the letter 'A', write the letter 'D' next to it.",1152,023.pot,13,2107.5328020845986,1727.2880822666446,1,0,0
+1,69,6,9,D,A,"After writing the letter 'A', write the letter 'D' next to it.",1152,023.pot,14,2075.259286775062,1753.5132926710173,1,0,0
+1,69,6,9,D,A,"After writing the letter 'A', write the letter 'D' next to it.",1152,023.pot,15,2046.2690102363838,1770.5518497490386,1,0,0
+1,69,6,9,D,A,"After writing the letter 'A', write the letter 'D' next to it.",1152,023.pot,16,2034.6052448210735,1777.8153482477169,1,0,0
+1,69,6,9,D,A,"After writing the letter 'A', write the letter 'D' next to it.",1152,023.pot,17,2027.4284620275753,1768.4650905265405,0,0,1

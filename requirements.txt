@@ -1,0 +1,5 @@
+# The viewer only needs Pillow for the CSV path.
+pillow>=9.0
+
+# numpy is optional -- only used if you pass a .npy file instead of a .csv.
+numpy>=1.20
